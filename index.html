@@ -1,0 +1,1160 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4f6f3">
+<meta name="description" content="334 free resources across programming, data, AI, design, product, community and career. Take the quiz, get your path. From the Office of the Software Directors, NACOS KWASU Chapter.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tech Resources">
+<meta property="og:title" content="Tech Resources — Free resources for every path in tech">
+<meta property="og:description" content="334 free resources across programming, data, AI, design, product, community and career. Take the quiz, get your path. From the Office of the Software Directors, NACOS KWASU Chapter.">
+<meta property="og:image" content="https://raw.githubusercontent.com/hassan2bit/tech-resources/main/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tech Resources — free resources for every path in tech, from the Office of the Software Directors, NACOS KWASU Chapter">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tech Resources — Free resources for every path in tech">
+<meta name="twitter:description" content="334 free resources across programming, data, AI, design, product, community and career. Take the quiz, get your path. From the Office of the Software Directors, NACOS KWASU Chapter.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/hassan2bit/tech-resources/main/og-image.png">
+<meta name="twitter:image:alt" content="Tech Resources — free resources for every path in tech, from the Office of the Software Directors, NACOS KWASU Chapter">
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>Tech Resources — Free resources for every path in tech</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f3; --panel:#ffffff; --ink:#14201a; --muted:#5a6b61; --line:#d8e0d9;
+  --green:#14532d; --green-ink:#ffffff; --accent:#d97706; --chip:#e7efe8; --chip-ink:#1c3a28;
+  --focus:#b45309; --done:#dcfce7; color-scheme:light;
+}
+:root[data-theme="dark"]{ --bg:#0c120e; --panel:#141c16; --ink:#e8f0e9; --muted:#9db3a4; --line:#27352b;
+  --green:#2f7d4f; --accent:#f59e0b; --chip:#1d2b21; --chip-ink:#cfe5d4; --focus:#fbbf24; --done:#17351f; color-scheme:dark; }
+:root[data-theme="light"]{ --bg:#f4f6f3; --panel:#ffffff; --ink:#14201a; --muted:#5a6b61; --line:#d8e0d9;
+  --green:#14532d; --green-ink:#ffffff; --accent:#d97706; --chip:#e7efe8; --chip-ink:#1c3a28;
+  --focus:#b45309; --done:#dcfce7; color-scheme:light; }
+:root[data-theme="dark"] h1 .hl{color:#7fd6a4}
+:root[data-theme="dark"] .day .d{color:#7fd6a4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));line-height:1.45}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px 64px}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+
+/* hero */
+
+
+.brand{position:relative}
+.menu-btn{margin-left:auto;min-width:46px;min-height:46px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel);font-size:20px;line-height:1}
+.menu-panel{position:absolute;right:0;top:calc(100% + 8px);z-index:50;width:min(300px,86vw);background:var(--panel);border:1.5px solid var(--line);border-radius:14px;box-shadow:0 14px 36px rgba(0,0,0,.2);padding:8px}
+.menu-panel button{display:block;width:100%;min-height:46px;padding:11px 13px;border:0;border-radius:9px;background:transparent;text-align:left;font-size:15.5px;font-weight:500}
+.menu-panel button:hover{background:var(--chip)}
+.menu-note{margin:14px 0 0;background:var(--chip);border-radius:14px;padding:16px 18px;max-width:640px}
+.menu-note h3{margin:0 0 6px;font-size:17px}
+.menu-note p{margin:0 0 10px;color:var(--muted)}
+.team-slot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:11px 0;border-top:1px solid var(--line)}
+.team-slot b{display:block}
+.team-slot span{color:var(--muted);font-size:14px}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.brand img{width:52px;height:52px;border-radius:50%;object-fit:cover;background:#fff;border:1.5px solid var(--line)}
+.brand p{margin:0;line-height:1.3}
+.brand .from{font-weight:600;font-size:15px}
+.brand .sub{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.hero{padding:24px 0 20px;border-bottom:2px solid var(--ink)}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+h1{font-size:clamp(30px,6vw,52px);line-height:1.05;margin:0 0 12px;letter-spacing:-.02em;max-width:16ch}
+h1 .hl{color:var(--green);box-shadow:inset 0 -0.32em 0 color-mix(in srgb,var(--accent) 45%,transparent)}
+.lede{font-size:17px;color:var(--muted);max-width:58ch;margin:0 0 20px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{min-height:44px;padding:10px 18px;border-radius:10px;border:1.5px solid var(--ink);background:var(--panel);font-weight:600}
+.btn.primary{background:var(--green);border-color:var(--green);color:var(--green-ink)}
+.btn:active{transform:translateY(1px)}
+.stats{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:20px;font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted)}
+.stats b{color:var(--ink);font-size:16px}
+
+/* segmented view switch */
+.viewbar{position:sticky;top:0;z-index:20;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line)}
+.seg{display:flex;background:var(--chip);border-radius:12px;padding:4px;max-width:460px}
+.seg button{flex:1;min-height:42px;border:0;border-radius:9px;background:transparent;font-weight:600;color:var(--chip-ink)}
+.seg button[aria-selected="true"]{background:var(--panel);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.18)}
+
+/* tabs + filters */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 14px}
+.tab{min-height:38px;padding:7px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--panel);font-weight:500;font-size:14px}
+.tab .n{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);margin-left:5px}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tab[aria-selected="true"] .n{color:inherit;opacity:.7}
+.filters{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:8px}
+@media(min-width:720px){ .filters{grid-template-columns:2fr 1fr 1fr 1fr} }
+.field label{display:block;font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.field input,.field select{width:100%;min-height:44px;padding:9px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--panel)}
+.countline{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted);margin:14px 0 10px}
+
+/* resource cards */
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:680px){ .grid{grid-template-columns:1fr 1fr} }
+@media(min-width:1020px){ .grid{grid-template-columns:1fr 1fr 1fr} }
+.card{background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.card.done{background:var(--done)}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.card h3{margin:0;font-size:17px;line-height:1.25}
+.card h3 a{color:inherit;text-decoration:none}
+.card h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+.ext{color:var(--accent);font-weight:700}
+.desc{margin:0;color:var(--muted);font-size:14.5px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-family:"IBM Plex Mono",monospace;font-size:11.5px;padding:3px 8px;border-radius:999px;background:var(--chip);color:var(--chip-ink)}
+.tag.extra{background:var(--accent);color:#1a1205;font-weight:600}
+.tag.level{border:1px solid var(--line);background:transparent;color:var(--muted)}
+.card-foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+.mini{min-height:38px;padding:7px 13px;border-radius:9px;border:1.5px solid var(--line);background:transparent;font-size:13.5px;font-weight:600}
+.mini[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:var(--green-ink)}
+.open-link{min-height:38px;display:inline-flex;align-items:center;padding:7px 13px;border-radius:9px;background:var(--ink);color:var(--bg);font-size:13.5px;font-weight:600;text-decoration:none}
+.empty{border:1.5px dashed var(--line);border-radius:14px;padding:28px 18px;text-align:center;color:var(--muted)}
+.empty button{margin-top:10px}
+
+/* quiz */
+.quiz{max-width:680px;margin:26px auto 0}
+.progress{height:8px;border-radius:99px;background:var(--chip);overflow:hidden;margin-bottom:8px}
+.progress i{display:block;height:100%;background:var(--green);border-radius:99px;transition:width .25s}
+.qmeta{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted);margin:0 0 18px}
+.quiz h2{font-size:clamp(22px,4.5vw,30px);margin:0 0 6px;line-height:1.2}
+.qsub{color:var(--muted);margin:0 0 20px}
+.opts{display:grid;gap:10px}
+.opt{min-height:56px;text-align:left;padding:13px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel);font-size:16px;font-weight:500}
+.opt small{display:block;color:var(--muted);font-weight:400;font-size:13.5px;margin-top:2px}
+.opt:hover{border-color:var(--green)}
+.opt[aria-pressed="true"]{border-color:var(--green);background:var(--chip)}
+.quiz-nav{display:flex;justify-content:space-between;gap:10px;margin-top:20px}
+
+/* profile */
+.profile-head{margin:26px 0 6px}
+.profile-head h2{font-size:clamp(26px,5vw,38px);margin:0 0 8px;line-height:1.12}
+.why{color:var(--muted);max-width:64ch;margin:0 0 16px;font-size:16px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.fact{background:var(--panel);border:1.5px solid var(--line);border-radius:10px;padding:8px 13px;font-size:14px}
+.fact b{display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:500}
+section.block{margin-top:30px}
+section.block>h3{font-size:20px;margin:0 0 4px}
+section.block>p{color:var(--muted);margin:0 0 14px}
+.days{display:grid;gap:10px}
+@media(min-width:760px){ .days{grid-template-columns:1fr 1fr} }
+.day{background:var(--panel);border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;gap:13px}
+.day .d{font-family:"IBM Plex Mono",monospace;font-weight:600;color:var(--green);white-space:nowrap;padding-top:1px}
+.day p{margin:0;font-size:15px}
+.pathlist{display:grid;gap:12px}
+.step-no{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted)}
+.runner{background:var(--chip);border-radius:14px;padding:18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.runner p{margin:0;max-width:52ch}
+.actions-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.note{font-size:13.5px;color:var(--muted);margin-top:10px}
+footer{margin-top:72px;padding:56px 16px 24px;text-align:center}
+footer p{margin:0 auto;max-width:920px;text-wrap:balance;text-transform:uppercase;letter-spacing:.26em;text-indent:.26em;line-height:1.9;color:#6f6a5c;font-size:clamp(11px,2.4vw,15px);font-weight:400;overflow-wrap:break-word}
+footer .foot-close{margin-top:14px;color:#1e4630;font-weight:700;font-size:clamp(13px,3vw,19px);letter-spacing:.28em;text-indent:.28em;line-height:1.7}
+:root[data-theme="dark"] footer p{color:#a8a294}
+:root[data-theme="dark"] footer .foot-close{color:#7fd6a4}
+
+/* search-first home */
+.searchbox{position:relative;max-width:640px;margin:0 0 18px}
+.searchbox input{width:100%;min-height:56px;padding:14px 18px;font-size:17px;border:2px solid var(--ink);border-radius:14px;background:var(--panel)}
+.suggest{position:absolute;left:0;right:0;top:calc(100% + 6px);background:var(--panel);border:1.5px solid var(--line);border-radius:12px;overflow:hidden;z-index:30;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.suggest button{display:flex;justify-content:space-between;gap:10px;width:100%;min-height:46px;padding:11px 15px;border:0;border-bottom:1px solid var(--line);background:transparent;text-align:left;font-size:15px}
+.suggest button:last-child{border-bottom:0}
+.suggest .kind{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;padding-top:3px}
+.viewbar-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.viewbar .seg{flex:1 1 280px}
+.sticky-search{flex:1 1 200px;min-height:44px;padding:9px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel)}
+.clusters{display:grid;grid-template-columns:1fr;gap:12px;margin:20px 0 6px}
+@media(min-width:680px){.clusters{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.clusters{grid-template-columns:1fr 1fr 1fr}}
+.cluster{text-align:left;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:16px;min-height:44px}
+.cluster h3{margin:0 0 4px;font-size:18px}
+.cluster p{margin:0;color:var(--muted);font-size:14px}
+.cluster .n{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted)}
+.cluster[aria-expanded="true"]{border-color:var(--green)}
+.domain-chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.results-head{margin:26px 0 6px;scroll-margin-top:120px}
+.results-head h2{font-size:clamp(24px,4.5vw,34px);margin:0 0 6px;line-height:1.15}
+.results-head p{color:var(--muted);margin:0 0 12px;max-width:62ch}
+.related{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 4px}
+.related span{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.level-sec{margin-top:26px;scroll-margin-top:120px}
+.level-sec>h3{font-size:20px;margin:0 0 12px}
+.level-sec>h3 .n{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted);font-weight:400}
+.show-more{margin-top:14px}
+.tag.start{background:var(--green);color:var(--green-ink);font-weight:600}
+.tag.paid{background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--ink);border:1px solid var(--accent);font-weight:600}
+.filters-panel{margin:12px 0 4px}
+#pane-path,#quiz-box,#profile-box,.quiz{scroll-margin-top:120px}
+#to-top{position:fixed;right:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:40;min-height:42px;padding:9px 15px;border-radius:999px;border:1.5px solid var(--ink);background:var(--panel);color:var(--ink);font-size:13.5px;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.22);opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .25s,transform .25s}
+#to-top.show{opacity:1;pointer-events:auto;transform:none}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="brand">
+      <img src="data:image/webp;base64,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" width="52" height="52" alt="Crest of the Office of the Software Directors, NACOS KWASU Chapter">
+      <p><span class="from">From the Office of the Software Directors</span><br><span class="sub">NACOS · KWASU Chapter</span></p>
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-haspopup="true">☰</button>
+      <nav class="menu-panel" id="menu-panel" hidden aria-label="Menu">
+        <button type="button" data-menu="search">Search</button>
+        <button type="button" data-menu="quiz">Take the quiz</button>
+        <button type="button" data-menu="browse">Browse domains</button>
+        <button type="button" data-menu="path">My path</button>
+        <button type="button" data-menu="saved">Saved resources</button>
+        <button type="button" data-menu="opportunities">Opportunities</button>
+        <button type="button" data-menu="community">Community</button>
+        <button type="button" data-menu="about">About Tech Resources</button>
+        <button type="button" data-menu="team">The team &amp; support</button>
+        <button type="button" data-menu="suggest">Suggest a resource / report a broken link</button>
+        <button type="button" data-menu="theme" id="theme-toggle">Switch to dark mode</button>
+      </nav>
+    </div>
+    <div class="menu-note" id="menu-note" hidden></div>
+    <p class="eyebrow">Tech Resources · Start here</p>
+    <h1>Find your way into tech without <span class="hl">drowning in links</span>.</h1>
+    <p class="lede">Free resources for every path in tech — programming, data, AI, design, product, community, career and more — organised so you never face the whole library at once. Search for a topic, pick an area below, or answer 8 quick questions and get a path that fits your stage, your device and your taste.</p>
+    <div class="searchbox">
+      <input id="hero-q" type="search" placeholder="Search topics or resources — try “SQL”, “design”, “hackathons”…" autocomplete="off" aria-label="Search resources">
+      <div class="suggest" id="suggest" hidden></div>
+    </div>
+    <div class="hero-actions">
+      <button class="btn primary" id="cta-quiz" type="button">Take the 8-question quiz</button>
+      <button class="btn" id="cta-browse" type="button">Browse all resources</button>
+    </div>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <div class="viewbar"><div class="viewbar-row">
+    <div class="seg" role="tablist" aria-label="View">
+      <button role="tab" id="view-browse" aria-selected="true" type="button">Browse resources</button>
+      <button role="tab" id="view-path" aria-selected="false" type="button">My path</button>
+    </div>
+    <input class="sticky-search" id="sticky-q" type="search" placeholder="Search the library…" autocomplete="off" aria-label="Search resources">
+  </div></div>
+
+  <main>
+    <!-- BROWSE -->
+    <div id="pane-browse">
+      <div class="clusters" id="clusters"></div>
+      <div class="domain-chips" id="domain-chips"></div>
+      <div class="results-head" id="results">
+        <h2 id="results-title">Start here</h2>
+        <p id="results-sub">A few good first doors into the library. Search above for anything specific, or pick an area to see its domains.</p>
+        <div class="related" id="related"></div>
+        <button class="btn" id="filter-toggle" type="button" aria-expanded="false">Filters</button>
+        <div class="filters-panel" id="filters-panel" hidden>
+          <div class="filters">
+            <div class="field"><label for="f-level">Level</label>
+              <select id="f-level"><option value="">All levels</option><option>Beginner</option><option>Intermediate</option><option>Pro</option></select></div>
+            <div class="field"><label for="f-cost">Cost</label>
+              <select id="f-cost"><option value="">Any cost</option><option value="free">Truly free only</option><option value="freemium">Free + paid (generous free tier)</option><option value="student">Free for students</option></select></div>
+            <div class="field"><label for="f-device">Device</label>
+              <select id="f-device"><option value="">Any device</option><option value="phone">Works on a phone</option><option value="laptop">Needs a laptop</option></select></div>
+          </div>
+        </div>
+      </div>
+      <p class="countline" id="countline" aria-live="polite"></p>
+      <div id="results-body"></div>
+      <div class="empty" id="empty" hidden>
+        <p>Nothing matches that combination yet.</p>
+        <button class="btn" id="clear-filters" type="button">Clear search and filters</button>
+      </div>
+    </div>
+
+    <!-- PATH / QUIZ / PROFILE -->
+    <div id="pane-path" hidden>
+      <div id="path-start" class="quiz">
+        <p class="eyebrow">Tech Resources quiz</p>
+        <h2>Find your starting point</h2>
+        <p class="qsub">8 questions about your stage, your device, your time and what you enjoy — code, data, design, product, community or something else. You get a recommended track, a first-week plan, and an ordered list of resources to work through. No account needed.</p>
+        <button class="btn primary" id="start-quiz" type="button">Start the quiz</button>
+        <div id="saved-preview"></div>
+      </div>
+      <div id="quiz-box" class="quiz" hidden></div>
+      <div id="profile-box" hidden></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Tech Resources</p>
+    <p>From the Office of the Software Directors · NACOS KWASU Chapter</p>
+    <p class="foot-close">One NACOS, Nobody Dies</p>
+  </footer>
+</div>
+<button id="to-top" type="button" aria-label="Back to top" hidden>↑ Back to top</button>
+<script>
+"use strict";
+/* Resource fields: name, url, domain, level, device(phone|laptop), cost label, cost group, format, description, tags, extra? */
+var R=[
+/* Debugging labs */
+["SadServers","https://sadservers.com","Backend","Intermediate","laptop","Free + paid","freemium","Build","A Linux server is broken and the clock is running. You get a shell and a symptom — fix it like on-call work.",["systems","security"]],
+["Buglyst","https://buglyst.com","Backend","Intermediate","laptop","Free","free","Build","Debugging labs built on real open-source code. Reproduce the fault, patch it small, pass the hidden checks.",["opensource"]],
+["Gronex","https://gronex.org","Backend","Intermediate","laptop","Free to try","freemium","Build","Real backend repos with failing tests, plus heap dumps and GC logs to read — all in the browser.",["systems"]],
+["BrokenRepo","https://brokenrepo.tech","Backend","Intermediate","laptop","Free + paid","freemium","Build","Full MERN projects with bugs planted in them and a report to work from. Includes famous failure write-ups.",["frontend"]],
+["PushForces","https://pushforces.com","Open Source","Intermediate","laptop","Free to try","freemium","Build","Take a real ticket in a real open-source product, fix it, and get marked by the project’s own tests.",["backend"]],
+["pwn.college","https://pwn.college","Security","Pro","laptop","Free","free","Course","A university course in low-level security. You earn belts by actually exploiting binaries.",["systems"]],
+["OverTheWire: Bandit","https://overthewire.org/wargames/bandit/","Security","Intermediate","laptop","Free","free","Game","SSH into a box where each level’s password hides somewhere on the system. Serious Linux practice.",["systems"]],
+["Prodou","https://prodou.net/en/","Systems","Beginner","phone","Free","free","Build","Linux, DNS, Docker and AWS inside a simulated terminal. Nothing to install, no sign-up.",["backend","security"]],
+["MitsuruTech Basics","https://mitsurutech.co.uk/resources/basics","Foundations","Beginner","phone","Free","free","Course","Short lessons on Git, SQL, networking and web security, each with a live container to practise in.",["backend","security","tools"]],
+/* Inside the machine */
+["Compiler Explorer","https://godbolt.org","Systems","Intermediate","phone","Free","free","Tool","Type C, Rust or Go and watch the assembly appear beside it, line by line.",["dsa"]],
+["CPU.land","https://cpu.land","Systems","Intermediate","phone","Free","free","Read","One long, readable page on what happens when a program runs — syscalls, ELF files, the scheduler.",[]],
+["The Illustrated TLS 1.3 Connection","https://tls13.xargs.org","Systems","Intermediate","phone","Free","free","Read","Every byte of a real HTTPS handshake, annotated. Tap a byte to see what it does.",["security","backend"]],
+["Python Tutor","https://pythontutor.com","Foundations","Beginner","phone","Free","free","Tool","Step through code while it draws the stack, heap and pointers. Recursion stops being magic.",["dsa"]],
+["VisuAlgo","https://visualgo.net","DSA","Beginner","phone","Free","free","Tool","Data structures and algorithms animated step by step, with your own inputs.",["foundations"]],
+["OSTEP","https://pages.cs.wisc.edu/~remzi/OSTEP/","Systems","Intermediate","phone","Free","free","Read","The operating systems textbook students actually finish. Free chapter PDFs.",[]],
+["Dive Into Systems","https://diveintosystems.org","Systems","Beginner","phone","Free","free","Read","Follows C down to assembly, caches and threads. A gentle first systems book, free online.",[]],
+["What happens when…","https://github.com/alex/what-happens-when","Backend","Beginner","phone","Free","free","Read","You type a URL and press Enter. This traces everything after that, down to the pixels.",["systems","frontend"]],
+["explainshell","https://explainshell.com","Tools","Beginner","phone","Free","free","Tool","Paste a scary terminal command and it labels what every flag does before you run it.",["systems"]],
+["Let’s Build a Simple Database","https://cstack.github.io/db_tutorial/","Backend","Intermediate","laptop","Free","free","Build","Write a small SQLite clone in C, from the REPL to the B-tree. Indexes stop being magic.",["systems","dsa"]],
+/* Small tools */
+["Webhook.site","https://webhook.site","Tools","Intermediate","phone","Free","free","Tool","Get an instant URL that shows every request sent to it. Stop guessing what a webhook sends.",["backend"]],
+["CyberChef","https://gchq.github.io/CyberChef/","Tools","Intermediate","phone","Free","free","Tool","Decode, decrypt, decompress and convert data by chaining small steps together.",["security"]],
+["JSON Crack","https://jsoncrack.com","Tools","Beginner","phone","Free","free","Tool","Turns a huge JSON response into a graph you can click through instead of scrolling.",["frontend","backend"]],
+["explain.dalibo","https://explain.dalibo.com","Backend","Pro","phone","Free","free","Tool","Paste a Postgres EXPLAIN ANALYZE plan and see exactly which part of the query is slow.",["tools"]],
+["transform.tools","https://transform.tools","Tools","Intermediate","phone","Free","free","Tool","Convert between JSON, TypeScript types, Zod schemas, Go structs, GraphQL and more.",["frontend","backend"]],
+["Regexper","https://regexper.com","Tools","Beginner","phone","Free","free","Tool","Draws your regex as a railroad diagram so you can see why it matches what it matches.",["dsa"]],
+["jq play","https://jqplay.org","Tools","Intermediate","phone","Free","free","Tool","Test jq filters on real JSON before they end up in a script you cannot debug.",["backend"]],
+["SQLime","https://sqlime.org","Backend","Beginner","phone","Free","free","Tool","A SQLite playground in the browser. Open a database file, run queries, share a link.",["tools"]],
+["crontab.guru","https://crontab.guru","Tools","Beginner","phone","Free","free","Tool","Type a cron expression and read back, in plain English, when it will run.",["backend","systems"]],
+["dbdiagram.io","https://dbdiagram.io","Backend","Beginner","phone","Free + paid","freemium","Tool","Write a database schema as text and get a clean ER diagram for your project or report.",["tools","design"]],
+["IT Tools","https://it-tools.tech","Tools","Beginner","phone","Free","free","Tool","UUIDs, hashes, JWT decoding, chmod, subnets — dozens of small developer tools on one page.",["security"]],
+["Bundlephobia","https://bundlephobia.com","Frontend","Intermediate","phone","Free","free","Tool","Check how much size an npm package adds to your bundle before you install it.",["tools"]],
+/* Student perks */
+["GitHub Student Developer Pack","https://education.github.com/pack","Student Perks","Beginner","phone","Student","student","Perk","Verify student status once and unlock most of the offers in this tab. Start here.",["opensource","tools"]],
+["Azure for Students","https://azure.microsoft.com/en-us/free/students","Student Perks","Beginner","laptop","Student","student","Perk","Cloud credit for students with no card required, renewable while you are enrolled. Check current terms.",["backend","systems"]],
+["JetBrains Student License","https://www.jetbrains.com/community/education/","Student Perks","Beginner","laptop","Student","student","Perk","IntelliJ IDEA Ultimate, PyCharm Pro, CLion and the rest, free for students and renewed yearly.",["tools"]],
+["Frontend Masters (via Student Pack)","https://education.github.com/pack","Student Perks","Beginner","phone","Student","student","Course","Months of paid-tier frontend courses and workshops claimed through the Student Pack.",["frontend"]],
+["A free portfolio domain","https://nc.me","Student Perks","Beginner","phone","Student","student","Perk","A free .me domain for a year (or .tech via the Pack). Put yourname.me on your CV.",["frontend"]],
+["Heroku credits (via Student Pack)","https://education.github.com/pack","Student Perks","Beginner","laptop","Student","student","Perk","Monthly platform credits through the Pack — enough to keep a side project online.",["backend"]],
+["MongoDB Atlas + certification (via Student Pack)","https://education.github.com/pack","Student Perks","Beginner","laptop","Student","student","Perk","Atlas credit plus a free MongoDB certification exam, claimed through the Pack.",["backend"]],
+["1Password (via Student Pack)","https://education.github.com/pack","Student Perks","Beginner","phone","Student","student","Perk","Free password manager for students, including developer tools for SSH keys and CLI secrets.",["security","tools"]],
+["Termius Pro (via Student Pack)","https://education.github.com/pack","Student Perks","Beginner","phone","Student","student","Perk","A polished SSH client with sync, paid features free while you are a student.",["systems","tools"]],
+["Figma Education","https://www.figma.com/education/","Student Perks","Beginner","phone","Student","student","Perk","Paid Figma features free for students. Learn proper UI design before your next hackathon.",["design","frontend"]],
+/* Beyond the syllabus */
+["The Missing Semester","https://missing.csail.mit.edu","Foundations","Beginner","laptop","Free","free","Course","MIT’s course on shell, Git, Vim, debugging and profiling — the tools every course assumes you know.",["tools","systems"]],
+["Crafting Interpreters","https://craftinginterpreters.com","Systems","Pro","laptop","Free","free","Read","Build two complete interpreters for a real language. The whole book is free to read online.",["dsa"]],
+["Build Your Own X","https://github.com/codecrafters-io/build-your-own-x","Foundations","Intermediate","laptop","Free","free","Build","Tutorials for rebuilding Git, Docker, Redis, a shell or a database from scratch. Pick a project here.",["systems","backend"]],
+["Teach Yourself CS","https://teachyourselfcs.com","Foundations","Beginner","phone","Free","free","Read","One recommended book and lecture series per CS subject. An opinionated list that saves weeks.",["systems","dsa"]],
+["OSSU Computer Science","https://github.com/ossu/computer-science","Foundations","Beginner","phone","Free","free","Course","A full CS degree path built from free courses, with prerequisites mapped out.",["dsa","systems"]],
+["Use The Index, Luke","https://use-the-index-luke.com","Backend","Intermediate","phone","Free","free","Read","SQL indexing and performance explained properly, in depth.",["dsa"]],
+["Refactoring.Guru","https://refactoring.guru","Foundations","Intermediate","phone","Free","free","Read","Design patterns and code smells, illustrated, with examples in many languages.",["backend"]],
+["Open Textbook Library","https://open.umn.edu/opentextbooks","Foundations","Beginner","phone","Free","free","Read","Over a thousand peer-reviewed university textbooks, free and legal to download.",["research"]],
+/* Learn by playing */
+["SQL Murder Mystery","https://mystery.knightlab.com","Backend","Beginner","phone","Free","free","Game","A murder, a database, and only your queries between you and the killer.",["dsa"]],
+["The Deadlock Empire","https://deadlockempire.github.io","Systems","Intermediate","phone","Free","free","Game","You play the thread scheduler and break badly written concurrent code. Race conditions, learned for good.",["dsa"]],
+["NandGame","https://nandgame.com","Systems","Beginner","phone","Free","free","Game","Start with a single NAND gate and build up to a working computer, puzzle by puzzle.",["foundations"]],
+["Oh My Git!","https://ohmygit.org","Tools","Beginner","laptop","Free","free","Game","A game that shows Git’s internals while you play. Rebasing stops being scary.",["opensource","foundations"]],
+["Elevator Saga","https://play.elevatorsaga.com","Frontend","Intermediate","phone","Free","free","Game","Program elevators in JavaScript to move as many people as possible. Scheduling, but fun.",["dsa"]],
+["Untrusted","https://alexnisnevich.github.io/untrusted/","Frontend","Intermediate","phone","Free","free","Game","A roguelike where the only way out of each level is editing the game’s own JavaScript.",["security"]],
+["Regex Crossword","https://regexcrossword.com","DSA","Beginner","phone","Free","free","Game","A crossword whose clues are regular expressions. Harder than it sounds.",["tools"]],
+["PGExercises","https://pgexercises.com","Backend","Intermediate","phone","Free","free","Build","A country club’s Postgres database and a ladder of questions, from SELECT to recursive CTEs.",["dsa"]],
+/* Research */
+["Connected Papers","https://www.connectedpapers.com","Research","Intermediate","phone","Free + paid","freemium","Tool","Paste one paper and get a map of the work related to it. A literature review, fast.",["ai"]],
+["Unpaywall","https://unpaywall.org","Research","Beginner","phone","Free","free","Tool","A browser extension that finds the free, legal copy of a paywalled paper. It usually exists.",[]],
+["alphaXiv","https://www.alphaxiv.org","Research","Intermediate","phone","Free","free","Read","Read arXiv papers with discussion threads in the margin, sometimes with authors replying.",["ai"]],
+["Hugging Face Papers","https://huggingface.co/papers/trending","Research","Intermediate","phone","Free","free","Read","Trending ML papers linked to their code, models and datasets.",["ai"]],
+["Semantic Scholar","https://www.semanticscholar.org","Research","Beginner","phone","Free","free","Tool","A one-line summary per paper plus a citation graph, so you know what is worth reading first.",["ai"]],
+["ResearchRabbit","https://www.researchrabbit.ai","Research","Intermediate","phone","Free + paid","freemium","Tool","Start a collection and it keeps suggesting related papers and authors as your list grows.",[]],
+["CORE","https://core.ac.uk","Research","Beginner","phone","Free","free","Tool","Search the full text of millions of open-access papers, not just their titles.",[]],
+/* Open doors */
+["Google Summer of Code","https://summerofcode.withgoogle.com","Open Source","Intermediate","laptop","Free","free","Program","Spend the summer on a real open-source project with a mentor, and get a stipend for it.",["backend","systems"]],
+["LFX Mentorship","https://mentorship.lfx.linuxfoundation.org","Open Source","Intermediate","laptop","Free","free","Program","Paid mentorships on Linux Foundation and CNCF projects, running several times a year.",["systems"]],
+["Outreachy","https://www.outreachy.org","Open Source","Intermediate","laptop","Free","free","Program","Paid remote open-source internships for people underrepresented in tech.",[]],
+["MLH Fellowship","https://fellowship.mlh.io","Open Source","Beginner","laptop","Free","free","Program","A remote 12-week program where you ship real software in a small team, like an internship.",["frontend","backend"]],
+["Good First Issue","https://goodfirstissue.dev","Open Source","Beginner","phone","Free","free","Tool","Beginner-friendly issues from popular repos, sorted by language. Your first PR starts here.",[]],
+["CodeTriage","https://www.codetriage.com","Open Source","Beginner","phone","Free","free","Tool","Subscribe to a repo and get one open issue in your inbox each day.",[]],
+["Up For Grabs","https://up-for-grabs.net","Open Source","Beginner","phone","Free","free","Tool","Projects that marked tasks specifically for new contributors, filterable by tag.",[]],
+/* Record, demo, explain */
+["OpenScreen","https://getopenscreen.com","Design & Demo","Beginner","laptop","Free","free","Tool","Record a polished demo with auto-zooms and styled backgrounds. No watermark, no account.",["frontend"]],
+["Cap","https://cap.so","Design & Demo","Beginner","laptop","Free + paid","freemium","Tool","Stop recording and a share link is ready. Open source, built for async demos.",[]],
+["OBS Studio","https://obsproject.com","Design & Demo","Intermediate","laptop","Free","free","Tool","Combine screen, webcam and microphone for tutorials, live coding or a full production setup.",[]],
+["ScreenToGif","https://www.screentogif.com","Design & Demo","Beginner","laptop","Free","free","Tool","Record part of your screen as a GIF, then trim it frame by frame. Made for README demos.",[]],
+["Excalidraw","https://excalidraw.com","Design & Demo","Beginner","phone","Free","free","Tool","Hand-drawn style diagrams for READMEs, architecture talks and system design interviews.",["systems","backend"]],
+["Slidev","https://sli.dev","Design & Demo","Intermediate","laptop","Free","free","Tool","Write slides in Markdown, embed live code, keep the whole deck in Git.",["frontend"]],
+/* Free swaps */
+["Penpot","https://penpot.app","Design & Demo","Intermediate","laptop","Free","free","Tool","Open-source design and prototyping in the browser, no subscription required.",["frontend"]],
+["AppFlowy","https://appflowy.io","Tools","Beginner","phone","Free + paid","freemium","Tool","Docs, wikis and kanban boards that work offline, with the option to host your own data.",[]],
+["Bitwarden","https://bitwarden.com","Security","Beginner","phone","Free + paid","freemium","Tool","A password manager whose free plan covers unlimited passwords on unlimited devices.",["tools"]],
+["LocalSend","https://localsend.org","Tools","Beginner","phone","Free","free","Tool","Send files between devices over Wi-Fi — no internet, account or cloud upload.",[]],
+["Zotero","https://www.zotero.org","Research","Beginner","laptop","Free + paid","freemium","Tool","Save papers in one click, organise your library and format citations for free.",[]],
+["Photopea","https://www.photopea.com","Design & Demo","Beginner","laptop","Free with ads","freemium","Tool","A browser-based Photoshop alternative that opens PSD files.",["frontend"]],
+["Kdenlive","https://kdenlive.org","Design & Demo","Intermediate","laptop","Free","free","Tool","A capable multi-track video editor for Windows, macOS and Linux.",[]],
+/* Ship it free */
+["Bruno","https://www.usebruno.com","Backend","Intermediate","laptop","Free","free","Tool","Keep API collections as plain files in your repo. No account or cloud lock-in.",["tools"]],
+["Hoppscotch","https://hoppscotch.io","Backend","Beginner","phone","Free","free","Tool","A fast browser-based API client. Nothing to install before you test a request.",["tools","frontend"]],
+["PocketBase","https://pocketbase.io","Backend","Intermediate","laptop","Free","free","Tool","A whole backend in one file: database, auth, file storage and an admin UI.",["frontend"]],
+["Supabase","https://supabase.com","Backend","Beginner","laptop","Free + paid","freemium","Tool","Postgres with auth, storage and APIs. Open source, with a free tier for small projects.",["frontend"]],
+["Coolify","https://coolify.io","Backend","Pro","laptop","Free","free","Tool","Turn a cheap server into your own push-to-deploy platform instead of renting a managed one.",["systems"]],
+["Uptime Kuma","https://uptime.kuma.pet","Backend","Intermediate","laptop","Free","free","Tool","Self-hosted uptime monitoring with status pages and alerts you control.",["systems"]],
+["Beekeeper Studio","https://www.beekeeperstudio.io","Backend","Intermediate","laptop","Free + paid","freemium","Tool","A friendly database client with an open-source Community edition for browsing and querying.",["tools"]],
+/* Local AI */
+["Ollama","https://ollama.com","AI","Intermediate","laptop","Free","free","Tool","Run open models like Llama, Qwen or Gemma locally, then call them from your own apps.",["backend"]],
+["LM Studio","https://lmstudio.ai","AI","Beginner","laptop","Free","free","Tool","A desktop app that helps you find which local models your laptop can actually run.",[]],
+["Open WebUI","https://openwebui.com","AI","Intermediate","laptop","Free","free","Tool","A polished chat interface for local models, with conversations staying on your setup.",["frontend"]],
+["Jan","https://jan.ai","AI","Beginner","laptop","Free","free","Tool","An offline AI assistant for private chats with local models. No cloud account required.",[]],
+["Buzz","https://github.com/chidiwilliams/buzz","AI","Beginner","laptop","Free","free","Tool","Transcribe lectures and meetings offline with Whisper, then export subtitles or text.",[]],
+["Upscayl","https://upscayl.org","AI","Beginner","laptop","Free","free","Tool","Sharpen and enlarge blurry images with open-source AI running on your own machine.",["design"]],
+/* Extra picks */
+["Stanford CS146S: The Modern Software Developer","https://themodernsoftware.dev","AI","Pro","phone","Free","free","Course","Stanford’s course on building software with AI agents — spec-driven development, MCP, agent skills. Slides and readings online.",["backend","systems"],"extra"],
+["LearnYard DSA Practice","https://learnyard.com/practice/dsa","DSA","Intermediate","phone","Free","free","Build","Pattern-based DSA practice sheet. Sign in free to track ticks, notes and streaks.",["foundations"],"extra"],
+["RuView","https://github.com/ruvnet/RuView","Systems","Pro","laptop","Free","free","Build","Open-source experiment turning Wi-Fi signals from ESP32 sensors into presence and pose sensing without cameras. Beta — needs hardware.",["ai","security"],"extra"],
+["Vidya","https://www.vidya-bodha.com/","Backend","Intermediate","phone","Free","free","Read","Articles and learning paths on backend, system design and distributed systems, with step-by-step builds in Go.",["systems","ai"],"extra"],
+/* ---- Expansion: researched Dec 2026, official pages ---- */
+/* Data Analysis */
+["Cisco Data Analytics Essentials","https://www.netacad.com/trainings/data-analytics-essentials","Data Analysis","Beginner","phone","Free","free","Course","About 30 hours of Excel, SQL and Tableau with labs and a portfolio project. Free, with a badge at the end.",["data","sql","start-here"]],
+["Khan Academy Statistics and Probability","https://www.khanacademy.org/math/statistics-probability","Data Analysis","Beginner","phone","Free","free","Course","Short videos and practice from averages and distributions up to inference and significance tests.",["data","maths"]],
+["SQLBolt","https://sqlbolt.com/","Data Analysis","Beginner","phone","Free","free","Build","Interactive SQL lessons in the browser — write a query, see the result, no account needed.",["sql","backend"]],
+["Mode SQL Tutorial","https://mode.com/sql-tutorial/","Data Analysis","Beginner","phone","Free","free","Read","SQL taught the analyst way: filtering, joins, aggregations and window functions on real-feeling data.",["sql"]],
+["Kaggle Learn","https://www.kaggle.com/learn","Data Analysis","Beginner","laptop","Free","free","Course","Short notebook micro-courses in Python, pandas, SQL and visualisation, each with a free certificate.",["data","python","data-science"]],
+["OpenIntro Statistics","https://www.openintro.org/book/os","Data Analysis","Beginner","phone","Free","free","Book","A full introductory statistics textbook as a free PDF, with exercises and labs.",["data","maths"]],
+["Seeing Theory","https://seeing-theory.brown.edu","Data Analysis","Beginner","phone","Free","free","Read","Probability and statistics as interactive pictures you can drag and play with. Archived but fully usable.",["data","maths"]],
+["Tableau Public","https://public.tableau.com/","Data Analysis","Beginner","laptop","Free","free","Tool","Publish dashboards for free and study thousands of public ones. Everything you post is public.",["data","design"]],
+["Microsoft Learn: Power BI","https://learn.microsoft.com/en-us/power-bi/","Data Analysis","Beginner","laptop","Free + paid","freemium","Course","Free learning paths for Power BI dashboards and reports. Sharing at work and the exam are paid.",["data"]],
+["freeCodeCamp Data Analysis with Python","https://www.freecodecamp.org/learn/data-analysis-with-python","Data Analysis","Intermediate","laptop","Free","free","Course","NumPy, pandas, Matplotlib and Seaborn through projects. Older curriculum, still solid practice.",["data","python"]],
+["Modern SQL","https://modern-sql.com/caniuse/qualify","Data Analysis","Intermediate","phone","Free","free","Read","The SQL features tutorials skip — window functions and newer syntax, with which databases support them.",["sql","backend"]],
+["Udacity A/B Testing (by Google)","https://www.udacity.com/course/ab-testing--ud257","Data Analysis","Intermediate","phone","Free","free","Course","How to design and read an A/B test properly, taught by Google instructors. Free course.",["data","product"]],
+["Causal Inference: The Mixtape","https://mixtape.scunning.com","Data Analysis","Pro","phone","Free + paid","freemium","Book","A free online book on proving cause, not just correlation. Print edition is paid.",["data","research"]],
+["Regression and Other Stories","https://avehtari.github.io/ROS-Examples/","Data Analysis","Pro","phone","Free + paid","freemium","Book","Regression done carefully, by Gelman and co-authors. PDF free for personal use; print is paid.",["data","maths"]],
+/* Data Science */
+["Berkeley Data 8","https://data8.org/","Data Science","Beginner","laptop","Free","free","Course","Berkeley's open foundations course: Python, statistics and real datasets, with the textbook online.",["data","python","start-here"]],
+["R for Data Science","https://r4ds.hadley.nz/","Data Science","Beginner","phone","Free","free","Book","The tidyverse book, free online: import, tidy, visualise and model data in R.",["data"]],
+["Think Stats","https://greenteapress.com/thinkstats2/","Data Science","Beginner","phone","Free","free","Book","Statistics learned by writing Python instead of memorising formulas. Free book.",["data","python","maths"]],
+["pandas Getting Started","https://pandas.pydata.org/docs/getting_started/index.html","Data Science","Beginner","laptop","Free","free","Read","The official pandas tutorials — the library every data job expects you to know.",["data","python"]],
+["Python Data Science Handbook","https://jakevdp.github.io/PythonDataScienceHandbook/","Data Science","Intermediate","phone","Free","free","Book","NumPy, pandas, Matplotlib and scikit-learn in one free online book.",["data","python","ai"]],
+["Python for Data Analysis","https://wesmckinney.com/book/","Data Science","Intermediate","phone","Free","free","Book","By the creator of pandas. The reference for wrangling data in Python, free online.",["data","python"]],
+["An Introduction to Statistical Learning","https://www.statlearning.com/","Data Science","Intermediate","phone","Free","free","Book","The friendly classic on regression, classification and trees. Free PDF with R and Python labs.",["data","ai","maths"]],
+["scikit-learn Tutorials","https://scikit-learn.org/stable/tutorial/index.html","Data Science","Intermediate","laptop","Free","free","Read","Official tutorials for the machine-learning library you will actually use at work.",["ai","python"]],
+["Harvard Stat 110","https://projects.iq.harvard.edu/stat110/home","Data Science","Intermediate","phone","Free","free","Lecture","Harvard's probability course: lectures, notes and problems, free to follow.",["maths","data"]],
+["Berkeley Data 100","https://ds100.org/","Data Science","Intermediate","laptop","Free","free","Course","The follow-up to Data 8: data science principles, modelling and bigger projects.",["data","python"]],
+["Full Stack Deep Learning: LLM Bootcamp","https://fullstackdeeplearning.com/llm-bootcamp/","Data Science","Pro","laptop","Free","free","Lecture","Free recordings on building LLM products end to end. From 2023, so some tooling advice is dated.",["ai","agents"]],
+["Machine Learning Systems (Harvard CS249r)","https://mlsysbook.ai/about/","Data Science","Pro","phone","Free","free","Book","How ML systems are engineered, not just trained. Free textbook online.",["ai","systems"]],
+["Machine Learning Engineering (Burkov)","https://www.mlebook.com/wiki/doku.php","Data Science","Pro","phone","Free + paid","freemium","Book","Read-first-pay-later book on taking models to production. Free to read and share.",["ai"]],
+/* Frontend beginner + depth */
+["MDN Learn Web Development","https://developer.mozilla.org/en-US/docs/Learn_web_development","Frontend","Beginner","phone","Free","free","Course","Mozilla's structured HTML, CSS and JavaScript path. The reference pros still open daily.",["frontend","start-here"]],
+["freeCodeCamp Responsive Web Design","https://www.freecodecamp.org/learn/2022/responsive-web-design/","Frontend","Beginner","phone","Free","free","Course","Build pages in the browser lesson by lesson, ending in five projects and a free certificate.",["frontend"]],
+["web.dev Learn","https://web.dev/learn","Frontend","Beginner","phone","Free","free","Course","Google's free courses on HTML, CSS, JavaScript, accessibility and performance.",["frontend"]],
+["The Odin Project: Foundations","https://www.theodinproject.com/paths/foundations/courses/foundations","Frontend","Beginner","laptop","Free","free","Course","Git, HTML, CSS and JavaScript through real projects on your own machine. Demanding, free, respected.",["frontend","backend"]],
+["Modern JavaScript Tutorial","https://javascript.info/","Frontend","Beginner","phone","Free","free","Book","JavaScript from zero to advanced as a readable textbook with tasks after each topic.",["frontend"]],
+["Frontend Mentor","https://www.frontendmentor.io/","Frontend","Beginner","laptop","Free + paid","freemium","Build","Rebuild real design briefs and get feedback. Plenty free; Pro designs are paid.",["frontend","design"]],
+["Patterns.dev","https://www.patterns.dev/","Frontend","Intermediate","phone","Free","free","Book","Free book on JavaScript, React and Vue patterns — rendering, performance and design trade-offs.",["frontend"]],
+["Testing Library","https://testing-library.com/","Frontend","Intermediate","laptop","Free","free","Read","Test the UI the way users see it, not the implementation. Docs and guiding principles.",["frontend","qa"]],
+["Next.js Learn","https://nextjs.org/learn","Frontend","Intermediate","laptop","Free","free","Course","Official course: build and deploy a full-stack dashboard with auth and data fetching.",["frontend","backend"]],
+["WAI ARIA Authoring Practices Guide","https://www.w3.org/WAI/ARIA/apg/","Frontend","Pro","phone","Free","free","Read","How accessible widgets should behave — keyboard patterns and ARIA, with working examples.",["frontend","design"]],
+["You Don't Know JS Yet","https://github.com/getify/You-Dont-Know-JS","Frontend","Pro","phone","Free + paid","freemium","Book","How JavaScript really works under the hood. Read free online; print and ebook are paid.",["frontend"]],
+["High Performance Browser Networking","https://hpbn.co/","Frontend","Pro","phone","Free","free","Book","Latency, TCP, TLS and HTTP explained for frontend engineers. Older, fundamentals still hold.",["frontend","systems"]],
+/* Backend beginner + depth */
+["Django Girls Tutorial","https://tutorial.djangogirls.org/en/","Backend","Beginner","laptop","Free","free","Build","Build and deploy a working Django blog in an afternoon, explained gently.",["backend","python","start-here"]],
+["The Odin Project: Full Stack Paths","https://www.theodinproject.com/paths","Backend","Beginner","laptop","Free","free","Course","Node, Express and PostgreSQL (or Rails) after Foundations, project by project.",["backend","frontend"]],
+["freeCodeCamp Back End and APIs","https://www.freecodecamp.org/learn/back-end-development-and-apis/","Backend","Beginner","phone","Free","free","Course","Node, Express and MongoDB APIs built in the browser, with a free certificate.",["backend"]],
+["FastAPI Learn","https://fastapi.tiangolo.com/learn/","Backend","Beginner","laptop","Free","free","Course","The official FastAPI tutorial — modern Python APIs with automatic docs.",["backend","python"]],
+["Rails Guides: Getting Started","https://guides.rubyonrails.org/getting_started.html","Backend","Beginner","laptop","Free","free","Build","Build a full CRUD app with Ruby on Rails, following the official guide.",["backend"]],
+["Full Stack Open","https://fullstackopen.com/en/","Backend","Intermediate","laptop","Free","free","Course","University of Helsinki's free course: React, Node, GraphQL, testing and CI, with a certificate.",["backend","frontend"]],
+["System Design Primer","https://github.com/donnemartin/system-design-primer","Backend","Intermediate","phone","Free","free","Read","Large-scale system design study guide with trade-offs, sample answers and flashcards.",["backend","career","systems"]],
+["Google API Design Guide","http://cloud.google.com/apis/design","Backend","Intermediate","phone","Free","free","Read","The API design rules used inside Google, kept as a living document.",["backend"]],
+["CMU 15-445 Database Systems","https://15445.courses.cs.cmu.edu/fall2025","Backend","Pro","laptop","Free","free","Lecture","How databases work inside: storage, indexes, query processing, transactions. Public materials.",["backend","systems"]],
+["MIT 6.824 Distributed Systems","https://pdos.csail.mit.edu/6.824/","Backend","Pro","laptop","Free","free","Lecture","Graduate course on replication, Raft, consistency and fault tolerance, with labs and papers.",["backend","systems"]],
+/* Mobile */
+["Android Basics with Compose","https://developer.android.com/courses/android-basics-compose/course","Mobile","Beginner","laptop","Free","free","Course","Google's official beginner path: Kotlin and Jetpack Compose, app by app. Needs Android Studio.",["mobile","start-here"]],
+["Learn Flutter","https://docs.flutter.dev/learn","Mobile","Beginner","laptop","Free","free","Course","The official Flutter pathway and codelabs — one codebase for Android and iOS.",["mobile"]],
+["React Native Get Started","https://reactnative.dev/docs/getting-started","Mobile","Beginner","laptop","Free","free","Read","Official React Native guides. Best if you already know some JavaScript and React.",["mobile","frontend"]],
+["Expo Tutorial","https://docs.expo.dev/tutorial/introduction/","Mobile","Beginner","laptop","Free + paid","freemium","Build","Build a React Native app step by step. Free to learn; cloud build limits apply on free tier.",["mobile"]],
+["Apple: Develop in Swift","https://developer.apple.com/tutorials/develop-in-swift/welcome-to-develop-in-swift-tutorials","Mobile","Beginner","laptop","Free","free","Course","Apple's SwiftUI tutorials. Building needs a Mac or iPad with Xcode.",["mobile"]],
+["Kotlin Koans","https://kotlinlang.org/docs/koans.html","Mobile","Intermediate","phone","Free","free","Build","Learn Kotlin by fixing failing tests, playable in the browser playground.",["mobile"]],
+["Now in Android","https://github.com/android/nowinandroid","Mobile","Intermediate","laptop","Free","free","Build","Google's official sample app showing modern Android architecture and offline-first design.",["mobile"]],
+["Stanford CS193p","https://cs193p.stanford.edu/","Mobile","Intermediate","laptop","Free","free","Lecture","Stanford's SwiftUI course lectures and materials, public. Building needs a Mac.",["mobile"]],
+/* DevOps & Cloud */
+["Linux Journey","https://linuxjourney.com/","DevOps & Cloud","Beginner","phone","Free","free","Course","The shell, permissions, users and networking in plain text lessons. Start here before servers.",["systems","start-here"]],
+["Docker Get Started","https://docs.docker.com/get-started/","DevOps & Cloud","Beginner","laptop","Free","free","Build","Official workshop: containers, images and Compose, hands on.",["backend","systems"]],
+["GitHub Skills","https://skills.github.com/","DevOps & Cloud","Beginner","laptop","Free","free","Course","Interactive courses inside GitHub itself — Actions, pull requests, code review.",["opensource","tools"]],
+["AWS Skill Builder","https://skillbuilder.aws/","DevOps & Cloud","Beginner","phone","Free + paid","freemium","Course","Free AWS digital courses and badges. Hands-on labs are the paid part.",["cloud"]],
+["Microsoft Learn: Azure Fundamentals Path","https://learn.microsoft.com/en-us/training/paths/introduction-cloud-infrastructure-apply-azure-skills-guided-projects/","DevOps & Cloud","Beginner","phone","Free + paid","freemium","Course","Free Azure learning paths with guided projects. The certification exam is paid.",["cloud"]],
+["Oracle MyLearn Foundations","https://learn.oracle.com/ols/course-list/163512","DevOps & Cloud","Beginner","phone","Free + paid","freemium","Course","Free Oracle Cloud, AI and Java foundation courses. Some advanced material is paid.",["cloud"]],
+["Cloudflare Workers Free Tier","https://developers.cloudflare.com/workers/platform/pricing/","DevOps & Cloud","Beginner","laptop","Free + paid","freemium","Tool","Run serverless code free up to daily limits — over the limit it stops, it does not bill you.",["cloud","backend"]],
+["Netlify Free Tier","https://www.netlify.com/pricing/","DevOps & Cloud","Beginner","laptop","Free + paid","freemium","Tool","Host sites free with a custom domain and CDN. Monthly credits cap the free tier.",["cloud","frontend"]],
+["AWS Free Tier","https://aws.amazon.com/free/complete-signup","DevOps & Cloud","Beginner","laptop","Free + paid","freemium","Tool","Free credits and always-free services to explore AWS. A card may be required to sign up — set billing alerts first.",["cloud"]],
+["Kubernetes Basics","https://kubernetes.io/docs/tutorials/kubernetes-basics/","DevOps & Cloud","Intermediate","laptop","Free","free","Build","Deploy, scale and update an app on Kubernetes, following the official tutorial.",["systems"]],
+["The Twelve-Factor App","https://12factor.net","DevOps & Cloud","Intermediate","phone","Free","free","Read","Twelve rules for building apps that deploy cleanly anywhere. Short and still quoted everywhere.",["backend"]],
+["Google Cloud Free Trial and Tier","https://cloud.google.com/signup-faqs","DevOps & Cloud","Intermediate","laptop","Free + paid","freemium","Tool","Trial credits plus an always-free tier. A payment method is required; the BigQuery sandbox needs no card.",["cloud","data"]],
+["Oracle Cloud Free Tier","https://www.oracle.com/cloud/free","DevOps & Cloud","Intermediate","laptop","Free + paid","freemium","Tool","Generous always-free servers. A card is required and prepaid or virtual cards are rejected.",["cloud"]],
+["Google SRE Book","https://sre.google/sre-book","DevOps & Cloud","Pro","phone","Free","free","Book","How Google keeps huge systems reliable. First edition free online.",["systems","backend"]],
+["Kubernetes The Hard Way","https://github.com/kelseyhightower/kubernetes-the-hard-way","DevOps & Cloud","Pro","laptop","Free","free","Build","Bootstrap Kubernetes by hand to truly understand it. Needs several machines or cloud budget.",["systems"]],
+/* AI */
+["Elements of AI","https://www.elementsofai.com/","AI","Beginner","phone","Free","free","Course","What AI is and is not, no coding needed, with a free certificate. Good first step.",["ai","start-here"]],
+["Google Machine Learning Crash Course","https://developers.google.com/machine-learning/crash-course","AI","Intermediate","phone","Free","free","Course","Videos, visualisations and Colab exercises from regression to LLMs. Needs some Python and maths.",["ai","data-science"]],
+["fast.ai Practical Deep Learning","https://course.fast.ai/","AI","Intermediate","laptop","Free","free","Course","Train real models from lesson one, theory after. Free course and book.",["ai","data-science"]],
+["Hugging Face Learn","https://huggingface.co/learn","AI","Intermediate","laptop","Free","free","Course","Free courses on Transformers, LLMs, diffusion and agents, with certificates.",["ai","agents"]],
+["MIT 6.S191 Introduction to Deep Learning","https://introtodeeplearning.com/","AI","Intermediate","phone","Free","free","Lecture","MIT's deep learning lectures and labs, public each year.",["ai"]],
+["Dive into Deep Learning","https://d2l.ai/","AI","Intermediate","laptop","Free","free","Book","Interactive deep-learning book with runnable notebooks, free online.",["ai","data-science"]],
+["Karpathy: Neural Networks Zero to Hero","https://karpathy.ai/zero-to-hero.html","AI","Intermediate","laptop","Free","free","Lecture","Build neural networks from scratch up to a small GPT. Needs solid Python.",["ai"]],
+["Mathematics for Machine Learning","https://mmlbook.com","AI","Intermediate","phone","Free + paid","freemium","Book","Linear algebra, calculus and probability aimed at ML. PDF free for personal use; print paid.",["ai","maths"]],
+["Deep Learning (Goodfellow et al.)","https://www.deeplearningbook.org/","AI","Pro","phone","Free + paid","freemium","Book","The rigorous textbook, free online. Pre-transformer, but the foundations are unmatched.",["ai","maths"]],
+["Made With ML","https://madewithml.com/","AI","Pro","laptop","Free + paid","freemium","Course","Designing, deploying and iterating ML systems. Lessons free; live cohorts paid.",["ai","backend"]],
+/* Lectures / open courseware */
+["Harvard CS50x","https://cs50.harvard.edu/x","Lectures","Beginner","laptop","Free + paid","freemium","Lecture","Harvard's intro CS: C, Python, SQL and web, with problem sets and a free CS50 certificate. The edX verified certificate is paid.",["foundations","start-here"]],
+["Berkeley CS61A","https://cs61a.org/","Lectures","Beginner","laptop","Free","free","Lecture","Berkeley's famous first CS course in Python, with labs and projects public.",["foundations","dsa"]],
+["Stanford CS106A","https://see.stanford.edu/Course/CS106A","Lectures","Beginner","phone","Free","free","Lecture","Stanford programming methodology lectures, free to watch.",["foundations"]],
+["NPTEL","https://nptel.ac.in/","Lectures","Beginner","phone","Free + paid","freemium","Lecture","IIT and IISc courses across CS and engineering. Learning is free; the proctored exam is paid.",["foundations"]],
+["MIT OpenCourseWare: Computer Science","https://ocw.mit.edu/search/?t=Computer+Science","Lectures","Intermediate","phone","Free","free","Lecture","MIT course notes, videos and problem sets across CS. No certificate, all substance.",["foundations","systems"]],
+["MIT 6.006 Introduction to Algorithms","https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/","Lectures","Intermediate","phone","Free","free","Lecture","Algorithms lectures and problem sets from MIT, free.",["dsa","foundations"]],
+["MIT 18.06SC Linear Algebra","https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/","Lectures","Intermediate","phone","Free","free","Lecture","Gilbert Strang's linear algebra lectures — the maths behind ML, taught beautifully.",["maths","ai","data"]],
+["Princeton Algorithms","https://algs4.cs.princeton.edu/home/","Lectures","Intermediate","laptop","Free","free","Book","The Algorithms textbook site with Java code and exercises for every chapter.",["dsa"]],
+["Learn Anything","https://learn-anything.xyz/","Foundations","Beginner","phone","Free","free","Tool","Topic maps showing how subjects connect and what to learn next. Good for exploring before committing.",["research"]],
+/* Opportunities */
+["AWS Educate","https://aws.amazon.com/education/awseducate/","Opportunities","Beginner","phone","Free","free","Program","Free cloud and AI badges and labs for students aged 13+. No card needed to learn.",["cloud","start-here"]],
+["IBM SkillsBuild","https://skillsbuild.org/","Opportunities","Beginner","phone","Free","free","Program","Free courses and credentials in data, AI, cybersecurity and more.",["career"]],
+["GDG on Campus","https://developers.google.com/community/gdg","Opportunities","Beginner","phone","Free","free","Community","Google Developer Groups on campuses worldwide — workshops, study jams and DevFest. Find or start a chapter.",["community"]],
+["Ingressive for Good","https://ingressive.org/","Opportunities","Beginner","phone","Free","free","Program","Scholarships and training for African youth in tech. Recurring programmes — check the site for open ones.",["career","community"]],
+["She Code Africa","https://shecodeafrica.org/","Opportunities","Beginner","phone","Free","free","Community","Mentorship, bootcamps and community for African women in tech. Recurring programmes.",["community","career"]],
+["ALX Africa","https://www.alxafrica.com/","Opportunities","Beginner","laptop","Free + paid","freemium","Program","Sponsored tech programmes for African learners. Check eligibility, hub and any admin fee before applying.",["career"]],
+["Zindi","https://zindi.world/","Opportunities","Intermediate","laptop","Free","free","Platform","African data science and AI competitions with real datasets and prizes. Recurring challenges.",["data","data-science","ai"]],
+["Kaggle Competitions","https://www.kaggle.com/competitions","Opportunities","Intermediate","laptop","Free","free","Platform","Data competitions from beginner playgrounds to serious prize pools. Learn from public notebooks.",["data","data-science"]],
+/* Hackathons */
+["HackerEarth Challenges","https://www.hackerearth.com/challenges/","Hackathons","Beginner","phone","Free","free","Platform","Company hackathons and coding challenges. Registering for hackathons is free.",["career","start-here"]],
+["Devfolio Hackathons","https://devfolio.co/hackathons","Hackathons","Beginner","phone","Free + paid","freemium","Platform","Browse and apply to online and in-person hackathons, many student-run. Check each event's terms.",["career"]],
+["Starfield Labs AI Hackathons","https://starfieldlabs.ai/ai-hackathons","Hackathons","Beginner","phone","Free","free","Program","Recurring online AI hackathons for all levels, with free registration and credits.",["ai","agents"]],
+["NASA Space Apps Challenge","https://www.spaceappschallenge.org/","Hackathons","Beginner","phone","Free","free","Program","Annual global hackathon using NASA open data, teams up to six. Seasonal — check dates each year.",["data","community"]],
+["HackerEarth Guide to Hackathons","https://www.hackerearth.com/blog/hackerearth-guide-hackathons","Hackathons","Beginner","phone","Free","free","Guide","How hackathons work: registration, teaming, building, judging and demos.",["career"]],
+["Hackathon Pitch Guide (Univ. of Memphis)","https://www.memphis.edu/publichealth/pdfs/hackathon-abstract-pitch-creation-guide-2025.pdf","Hackathons","Beginner","phone","Free","free","Guide","Structuring your problem, pitch and demo, with a rehearsal checklist. PDF.",["product"]],
+["Data Science Nigeria AI Bootcamp","https://datasciencenigeria.org/2026_aibootcamp/","Hackathons","Intermediate","laptop","Free","free","Program","Seasonal qualifying hackathon leading to a hybrid bootcamp; finalists are sponsored. Check for the next cycle.",["data","ai","community"]],
+/* UI/UX */
+["Laws of UX","https://lawsofux.com/","UI/UX","Beginner","phone","Free","free","Read","The psychology principles behind good interfaces, one clear page each.",["design","frontend","start-here"]],
+["Material Design 3","https://m3.material.io/","UI/UX","Beginner","phone","Free","free","Read","Google's design system: components, colour, type and motion, with guidelines.",["design","mobile","frontend"]],
+["Apple Human Interface Guidelines","https://developer.apple.com/design/human-interface-guidelines","UI/UX","Beginner","phone","Free","free","Read","How Apple expects apps to look and behave — patterns worth stealing anywhere.",["design","mobile"]],
+["GOV.UK Design System","https://design-system.service.gov.uk/","UI/UX","Beginner","phone","Free","free","Read","Accessible components and patterns, researched with real users. A masterclass in clarity.",["design","frontend"]],
+["Nielsen Norman Group Articles","https://www.nngroup.com/articles/","UI/UX","Intermediate","phone","Free + paid","freemium","Read","Free research-backed UX articles. Their courses and reports are paid.",["design","research"]],
+["Growth.Design Case Studies","https://growth.design/case-studies/","UI/UX","Intermediate","phone","Free + paid","freemium","Read","Psychology-backed teardowns of Duolingo, Spotify and others. Case studies free; masterclass paid.",["design","product"]],
+["DesignSystems.com","https://www.designsystems.com/","UI/UX","Intermediate","phone","Free","free","Read","Figma's publication on building and running design systems.",["design","frontend"]],
+["MeasuringU UX Methods","https://measuringu.com/tag/methods/","UI/UX","Pro","phone","Free + paid","freemium","Read","UX research methods and metrics in depth. Articles free; courses and reports paid.",["design","research","data"]],
+/* Game Dev */
+["Godot: Step by Step","https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html","Game Dev","Beginner","laptop","Free","free","Build","Your first 2D and 3D games in Godot, a free engine light enough for modest laptops.",["start-here"]],
+["Unity Learn Pathways","https://learn.unity.com/pathways","Game Dev","Beginner","laptop","Free","free","Course","Free guided pathways and projects for the Unity engine.",[]],
+["Epic Games Learning","https://dev.epicgames.com/community/learning","Game Dev","Beginner","laptop","Free","free","Course","Free Unreal Engine tutorials and courses from Epic.",[]],
+["CS50's Introduction to Game Development","https://cs50.harvard.edu/games/","Game Dev","Intermediate","laptop","Free + paid","freemium","Lecture","Harvard lectures building classic games. Free to take; verified certificate paid.",["foundations"]],
+["Game Programming Patterns","https://gameprogrammingpatterns.com/","Game Dev","Intermediate","phone","Free","free","Book","The patterns real games are built with, free online and beautifully written.",["foundations"]],
+["LearnOpenGL","https://learnopengl.com/","Game Dev","Intermediate","laptop","Free","free","Book","Modern graphics programming from triangles to lighting, ending in a small game.",["systems"]],
+["Handmade Hero","https://handmadehero.org","Game Dev","Intermediate","laptop","Free + paid","freemium","Lecture","Watch a complete game built from scratch, every line explained. Videos free; source code paid.",["systems"]],
+/* Security on-ramp + depth */
+["picoCTF","https://picoctf.org/","Security","Beginner","phone","Free","free","Game","Beginner capture-the-flag challenges from Carnegie Mellon. The friendliest way into security.",["start-here"]],
+["Cisco Introduction to Cybersecurity","https://www.netacad.com/courses/cybersecurity/introduction-cybersecurity","Security","Beginner","phone","Free","free","Course","Free beginner course on threats, protection and security careers, with a badge.",["career"]],
+["PortSwigger Web Security Academy","https://portswigger.net/web-security","Security","Beginner","laptop","Free","free","Build","Free labs on real web vulnerabilities — SQL injection, XSS and more, from Burp Suite's makers.",["backend"]],
+["TryHackMe","https://tryhackme.com/","Security","Beginner","laptop","Free + paid","freemium","Build","Guided hacking rooms in the browser. A generous free set; Premium unlocks the rest.",["systems"]],
+["Hack The Box Labs","https://www.hackthebox.com/individuals/labs","Security","Intermediate","laptop","Free + paid","freemium","Build","Realistic machines to break into. Selected labs free; subscriptions unlock more.",["systems"]],
+["CryptoHack","https://cryptohack.org/","Security","Intermediate","laptop","Free","free","Game","Learn modern cryptography by solving puzzles in Python — AES, RSA, elliptic curves.",["maths"]],
+["MITRE ATT&CK","https://attack.mitre.org/","Security","Intermediate","phone","Free","free","Read","The catalogue of attacker tactics and techniques defenders use daily.",["research"]],
+["CyberDefenders Blue Team Labs","https://cyberdefenders.org/blueteam-ctf-challenges/?content=free","Security","Intermediate","laptop","Free + paid","freemium","Build","Defensive investigations: forensics, Splunk, threat hunting. Use the free filter.",["systems"]],
+["Stanford CS255 Cryptography","https://cs255.stanford.edu/syllabus.html","Security","Intermediate","phone","Free","free","Lecture","Applied cryptography lectures — AES, hashing, Diffie-Hellman, RSA.",["maths"]],
+["OWASP Cheat Sheet Series","https://cheatsheetseries.owasp.org","Security","Intermediate","phone","Free","free","Read","Short, practical secure-coding guides for builders, on every common risk.",["backend","frontend"]],
+["OWASP Web Security Testing Guide","https://wstg.owasp.org/","Security","Pro","phone","Free","free","Read","The full web-app penetration testing methodology, open source.",["backend"]],
+["Cryptopals Challenges","https://www.cryptopals.com/sets/1","Security","Pro","laptop","Free","free","Build","Implement real cryptographic attacks yourself across 66 challenges. No account needed.",["maths"]],
+/* QA & Testing */
+["Test Automation University","https://testautomationu.com/","QA & Testing","Beginner","phone","Free","free","Course","Free courses and certificates on test automation tools and practices.",["start-here"]],
+["Postman Academy","https://academy.postman.com/","QA & Testing","Beginner","phone","Free","free","Course","API testing courses and badges from the Postman team.",["backend"]],
+["Playwright Documentation","https://playwright.dev/docs/intro","QA & Testing","Beginner","laptop","Free","free","Build","Write your first browser tests with Microsoft's Playwright, following the official intro.",["frontend"]],
+["Selenium Documentation","https://www.selenium.dev/documentation/","QA & Testing","Beginner","laptop","Free","free","Read","Official guides to browser automation with WebDriver.",["frontend"]],
+["ISTQB Foundation Syllabus and Sample Exams","https://istqb.org/sdm_categories/certified-tester-foundation-level-ctfl-v4-0/","QA & Testing","Intermediate","phone","Free","free","Read","Official free syllabus and sample exams for the testing certification. The exam itself is paid.",["career"]],
+["Ministry of Testing Club","https://club.ministryoftesting.com/guidelines","QA & Testing","Intermediate","phone","Free + paid","freemium","Community","A working testers' community you can join free. Professional tiers are paid.",["community"]],
+/* Embedded & IoT */
+["Raspberry Pi Projects","https://projects.raspberrypi.org/en","Embedded & IoT","Beginner","phone","Free","free","Build","Step-by-step coding and electronics projects, many needing no hardware to start reading.",["start-here"]],
+["Arduino Learn","https://docs.arduino.cc/learn/","Embedded & IoT","Beginner","laptop","Free","free","Course","Official Arduino tutorials. The hardware is the cost; the learning is free.",["systems"]],
+["Adafruit Learn","https://learn.adafruit.com/","Embedded & IoT","Beginner","phone","Free","free","Read","Illustrated electronics and microcontroller guides, project by project.",["systems"]],
+["SparkFun Tutorials","https://learn.sparkfun.com/tutorials","Embedded & IoT","Beginner","phone","Free","free","Read","Electronics fundamentals — circuits, sensors, soldering — explained for beginners.",["systems"]],
+["The Embedded Rust Book","https://docs.rust-embedded.org/book/intro/index.html","Embedded & IoT","Intermediate","laptop","Free","free","Book","Bare-metal Rust on ARM microcontrollers, the official book. Examples assume a dev board.",["systems"]],
+["Interrupt (Memfault)","https://community.memfault.com/c/blog/5","Embedded & IoT","Intermediate","phone","Free","free","Read","Firmware engineering in practice: debugging, bootloaders, watchdogs, Zephyr.",["systems"]],
+/* Blockchain */
+["ethereum.org Developers","https://ethereum.org/en/developers/","Blockchain","Beginner","phone","Free","free","Read","Concepts, tutorials and tools for building on Ethereum, maintained by the community.",["start-here"]],
+["CryptoZombies","https://cryptozombies.io/","Blockchain","Beginner","phone","Free","free","Game","Learn Solidity by building a zombie game in the browser. Ageing, still a gentle first step.",["game"]],
+["Alchemy University","https://www.alchemy.com/university","Blockchain","Beginner","phone","Free","free","Course","In-browser Solidity and web3 bootcamp, free.",["backend"]],
+["Mastering Ethereum","https://github.com/ethereumbook/ethereumbook","Blockchain","Intermediate","phone","Free + paid","freemium","Book","The developer book on Ethereum, read free online. Print is paid.",["systems"]],
+["RareSkills: Learn Solidity","https://rareskills.io/learn-solidity","Blockchain","Intermediate","laptop","Free + paid","freemium","Course","Ungated Solidity course for programmers, up to advanced topics. Live bootcamps paid.",["security"]],
+["Cyfrin Updraft","https://updraft.cyfrin.io/","Blockchain","Intermediate","laptop","Free","free","Course","Solidity, Foundry and smart-contract security courses, free.",["security"]],
+/* Tech Writing */
+["Google Technical Writing Courses","https://developers.google.com/tech-writing","Tech Writing","Beginner","phone","Free","free","Course","Write clear documentation: words, sentences, lists, tables. Short and immediately useful.",["start-here","career"]],
+["Write the Docs","https://www.writethedocs.org/","Tech Writing","Beginner","phone","Free","free","Community","The documentation community: guides, conferences, job board and Slack.",["community"]],
+["Diátaxis","https://diataxis.fr/","Tech Writing","Intermediate","phone","Free","free","Read","A framework for structuring docs into tutorials, how-tos, reference and explanation.",["product"]],
+["Microsoft Writing Style Guide","https://learn.microsoft.com/en-us/style-guide/welcome/","Tech Writing","Intermediate","phone","Free","free","Read","Voice, terminology and bias-free writing for technology, free to adopt.",[]],
+["Documenting APIs (Tom Johnson)","https://idratherbewriting.com/learnapidoc/","Tech Writing","Intermediate","phone","Free","free","Course","A free 17-chapter course on REST API documentation and OpenAPI.",["backend"]],
+["Docusaurus Documentation","https://www.docusaurus.io/docs","Tech Writing","Intermediate","laptop","Free","free","Tool","Build docs sites from Markdown with versioning and search. Free and open source.",["frontend","tools"]],
+["Vale","https://vale.sh/","Tech Writing","Pro","laptop","Free","free","Tool","Lint your prose against style rules in your editor and CI, offline.",["tools"]],
+/* Product */
+["Pendo Learning Lab","https://www.pendo.io/learninglab/","Product","Beginner","phone","Free","free","Course","Free one-hour product management courses ending in a verifiable badge.",["start-here","career"]],
+["Mind the Product Articles","https://www.mindtheproduct.com/articles/","Product","Beginner","phone","Free + paid","freemium","Read","A large free library of product articles and community. Conferences and training are paid.",["community"]],
+["Scrum.org Product Owner Learning Path","https://www.scrum.org/node/38272","Product","Beginner","phone","Free","free","Course","Free learning path for the Product Owner role. The certification exam is paid.",["career"]],
+["Atlassian Agile Coach","https://www.atlassian.com/agile","Product","Beginner","phone","Free","free","Read","Agile, Scrum and product practices explained plainly, free.",["community"]],
+["HubSpot Academy","https://academy.hubspot.com/","Product","Beginner","phone","Free","free","Course","Free courses and certifications across marketing, sales and service — useful product-adjacent skills.",["career"]],
+["Shape Up (Basecamp)","https://basecamp.com/shapeup/0.3-chapter-01","Product","Intermediate","phone","Free","free","Book","Basecamp's whole product-development book free online: shaping work and betting on cycles.",["community"]],
+["Amplitude North Star Hub","https://amplitude.com/north-star-hub","Product","Intermediate","phone","Free","free","Read","Free playbook and worksheet for choosing the metric your product lives by.",["data"]],
+["Product Talk (Teresa Torres)","https://www.producttalk.org/glossary-discovery-continuous-discovery/","Product","Intermediate","phone","Free + paid","freemium","Read","Continuous discovery and customer interviews. Articles and podcast free; courses paid.",["research"]],
+["Product Management Exercises","https://www.productmanagementexercises.com/interview-questions/execution","Product","Intermediate","phone","Free + paid","freemium","Build","Thousands of PM interview questions with community answers. Free account; prep plan paid.",["career"]],
+["SVPG Product Management Articles","https://www.svpg.com/insights/product-management-articles/","Product","Pro","phone","Free","free","Read","Marty Cagan's archive on product teams, discovery and strategy. Read after the basics.",["career"]],
+/* Community — join */
+["DevCareer","https://devcareer.io/","Community","Beginner","laptop","Free","free","Community","Nigerian and pan-African developer community with mentors and training programmes you apply to join.",["career","start-here"]],
+["Data Science Nigeria","https://datasciencenigeria.org/ai-invasion/","Community","Beginner","phone","Free","free","Community","Free AI classes and a Nigerian data and AI community with Slack access.",["data","ai"]],
+["Python Nigeria","https://www.pynigeria.org/","Community","Beginner","phone","Free","free","Community","Nigeria's Python community: meetups, workshops, hackathons and PyCon Nigeria.",["backend","data"]],
+["Women Techsters (Tech4Dev)","https://womentechsters.org/programs/bootcamp/","Community","Beginner","laptop","Free","free","Program","Free virtual bootcamps and community for African girls and women across six tech tracks. Seasonal cohorts.",["career"]],
+["PyLadies","https://kit.pyladies.com/en/latest/member/index.html","Community","Beginner","phone","Free","free","Community","Mentorship community for women and marginalised genders in Python, with local and remote chapters.",["backend"]],
+["RLadies+","https://rladies.org/about-us/involved/","Community","Beginner","phone","Free","free","Community","Gender-diversity community for R users: chapters, events, Slack and a member directory.",["data"]],
+["Data Umbrella","https://www.dataumbrella.org/about","Community","Beginner","phone","Free","free","Community","Global community for underrepresented people in data science and ML: meetups, Discord, webinars.",["data","ai"]],
+["Flutter Lagos","https://www.meetup.com/flutter-lagos","Community","Beginner","phone","Free","free","Community","Lagos Flutter and Dart meetup community in the official Flutter Meetup Network.",["mobile"]],
+["DEV Community","https://dev.to/about.html","Community","Beginner","phone","Free + paid","freemium","Community","Read and write developer articles, join discussions, ask for help. Core is free; a premium tier exists.",["career","tech-writing"]],
+["CHAOSS Newcomers","https://www.chaoss.community/kb/newcomers/","Community","Beginner","phone","Free","free","Community","Open-source community-health project anyone can join, with an Africa chapter.",["opensource"]],
+/* Community management */
+["Open Source Guides: Building Welcoming Communities","https://opensource.guide/building-community/","Community","Beginner","phone","Free","free","Guide","GitHub's guide to growing a contributor funnel and handling bad actors. Sibling guides cover governance.",["opensource"]],
+["Community Canvas","https://community-canvas.org/about","Community","Beginner","phone","Free","free","Guide","A free framework to design, analyse and improve any community.",["product"]],
+["WordPress Meetup Program Basics","https://make.wordpress.org/community/handbook/meetup-organizer/meetup-program-basics/","Community","Beginner","phone","Free","free","Guide","A practical handbook for running a local tech meetup, from a programme that runs thousands.",[]],
+["FeverBee Community Strategy","https://www.feverbee.com/strategy/overview/","Community","Intermediate","phone","Free + paid","freemium","Read","Free strategy material on growing and managing online communities. Courses and books are paid.",["product"]],
+["Discourse Moderation Guide","https://meta.discourse.org/t/discourse-moderation-guide-part-1-getting-started/63116/67","Community","Intermediate","phone","Free","free","Guide","Moderator onboarding: welcoming users, trust levels, team communication, managing content.",[]],
+["TODO Group Guides","https://todogroup.org/resources/guides/","Community","Pro","phone","Free","free","Guide","Open-source programme office guides on inclusive communities and community leadership.",["opensource"]],
+/* DSA depth */
+["USACO Guide","https://usaco.guide/","DSA","Intermediate","laptop","Free","free","Course","A free roadmap from Bronze to Platinum: curated resources, problem sets and solutions.",["foundations"]],
+["Codeforces","https://codeforces.com/","DSA","Intermediate","laptop","Free","free","Platform","Timed contests and a huge problem archive with editorials and a rating ladder.",["career"]],
+["CSES Problem Set","https://cses.fi/problemset","DSA","Intermediate","laptop","Free","free","Build","Curated algorithmic tasks by topic — DP, graphs, trees, strings, geometry.",["foundations"]],
+["AtCoder Contests","https://atcoder.jp/contests","DSA","Intermediate","laptop","Free","free","Platform","Weekly contests plus a permanent practice set for advanced data structures.",["career"]],
+["NeetCode","https://neetcode.io/","DSA","Intermediate","laptop","Free + paid","freemium","Course","Interview-pattern roadmaps with video explanations. Core lists free; Pro tier paid.",["career"]],
+["CP-Algorithms","https://cp-algorithms.com/","DSA","Pro","phone","Free","free","Read","Ad-free algorithm and data-structure articles with implementations, volunteer-run.",["foundations"]],
+/* Foundations depth */
+["Discrete Mathematics: An Open Introduction","http://discrete.openmathbooks.org/dmoi4.html","Foundations","Intermediate","phone","Free","free","Book","Free open textbook, interactive online with a free PDF. Print is paid.",["maths","dsa"]],
+["Programming Languages: Application and Interpretation","https://www.plai.org/","Foundations","Intermediate","laptop","Free","free","Book","A whole upper-level programming-languages textbook, free, with exercises.",["systems"]],
+["LLVM Kaleidoscope Tutorial","https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/LangImpl01.html","Foundations","Pro","laptop","Free","free","Build","Build a compiler frontend and JIT with LLVM, chapter by chapter.",["systems"]],
+["Introduction to Theoretical Computer Science","https://introtcs.org/public/index.html","Foundations","Pro","phone","Free","free","Book","Harvard's theory textbook free online: circuits, Turing machines, NP, cryptography.",["dsa","maths"]],
+/* Open Source strengthening */
+["Open Source Guides: How to Contribute","https://opensource.guide/how-to-contribute/","Open Source","Beginner","phone","Free","free","Guide","Code and non-code ways in, and how to find your first project. Start here.",["start-here","community"]],
+["First Contributions","https://github.com/firstcontributions/first-contributions","Open Source","Beginner","laptop","Free","free","Build","A guided first pull request: fork, clone, branch, edit, submit. Ten minutes, real PR.",["tools"]],
+["GitHub Docs: Finding Ways to Contribute","https://docs.github.com/en/get-started/exploring-projects-on-github/finding-ways-to-contribute-to-open-source-on-github","Open Source","Beginner","phone","Free","free","Guide","Use topics, Explore and good-first-issue labels, and check a project is maintained before diving in.",["tools"]],
+["Choose a License","https://choosealicense.com/licenses/","Open Source","Beginner","phone","Free","free","Guide","Compare MIT, Apache, GPL and friends — permissions, conditions, limitations in plain language.",[]],
+["GirlScript Summer of Code","https://gssoc.girlscript.org/open-source-guide","Open Source","Intermediate","laptop","Free","free","Program","Free three-month mentored open-source programme, open worldwide, built around real pull requests. Seasonal.",["opportunities"]],
+["Season of KDE","https://mentorship.kde.org/sok/","Open Source","Beginner","laptop","Free","free","Program","Seasonal mentored code and non-code contributions to KDE, with a certificate.",["opportunities"]],
+["Summer of Bitcoin","https://www.summerofbitcoin.org/how-it-works","Open Source","Intermediate","laptop","Free","free","Program","Apply in the February window to contribute to Bitcoin open-source projects with a stipend.",["opportunities","blockchain"]],
+["Igalia Coding Experience","https://www.igalia.com/coding-experience/","Open Source","Intermediate","laptop","Free","free","Program","Remote grant programme for CS and free-software students, formal or self-taught. Seasonal applications.",["opportunities"]],
+["Apache Community: Contributing","https://community.apache.org/contributors/","Open Source","Intermediate","phone","Free","free","Guide","The contributor-to-committer ladder at the Apache Software Foundation.",["community"]],
+["Open Source Guides: Maintainer Best Practices","https://opensource.guide/best-practices/","Open Source","Intermediate","phone","Free","free","Guide","Vision, process docs and expectations for people running a project others contribute to.",["community"]],
+["Producing Open Source Software","https://www.producingoss.com/en/producingoss.html","Open Source","Pro","phone","Free","free","Book","The maintainer's book on running an open-source project and its community, free online.",["community"]],
+["OpenSSF Best Practices Badge","https://www.bestpractices.dev","Open Source","Pro","phone","Free","free","Tool","Self-assess your project's security and quality practices and display the badge.",["security"]],
+["CHAOSS Metrics","https://chaoss.community/metrics/","Open Source","Pro","phone","Free","free","Read","Measure community health: time to first response, absence factor, release frequency.",["community","data"]],
+/* Research depth */
+["How to Read a Paper (Keshav)","https://www.cs.cmu.edu/~15712/papers/HowtoReadPaper.pdf","Research","Intermediate","phone","Free","free","Read","The three-pass method for reading papers and surveying a field. Short PDF, lasting skill.",[]],
+["The Turing Way","https://book.the-turing-way.org/","Research","Intermediate","phone","Free","free","Book","Reproducible, ethical, collaborative research practice, as a free handbook.",["data"]],
+["How to Write a Great Research Paper","https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/en-us-events-2013summerschool-simon-pj.pdf","Research","Intermediate","phone","Free","free","Read","Seven practical suggestions from Simon Peyton Jones, as free slides.",["tech-writing"]],
+/* AI Agents */
+["Hugging Face AI Agents Course","https://huggingface.co/learn/agents-course/unit0/introduction","AI Agents","Beginner","laptop","Free","free","Course","Beginner-to-expert agents course with smolagents, LlamaIndex and LangGraph. Free certificate; needs basic Python.",["ai","start-here"]],
+["Microsoft AI Agents for Beginners","https://github.com/microsoft/ai-agents-for-beginners","AI Agents","Beginner","laptop","Free + paid","freemium","Course","18 open lessons: tool use, agentic RAG, multi-agent systems, MCP. Some samples use paid model APIs.",["ai"]],
+["Hugging Face MCP Course","https://huggingface.co/learn/mcp-course/unit0/introduction","AI Agents","Beginner","laptop","Free","free","Course","Model Context Protocol from fundamentals to a deployed app, with free certificates.",["ai","tools"]],
+["smolagents","https://huggingface.co/docs/smolagents/index.md","AI Agents","Beginner","laptop","Free + paid","freemium","Tool","Build a tool-using agent in a few lines of Python. Local models are free; hosted inference may need quota.",["ai","python"]],
+["Anthropic: Building Effective Agents","https://www.anthropic.com/engineering/building-effective-agents","AI Agents","Intermediate","phone","Free","free","Read","Workflows versus agents, and the patterns that actually work, before you reach for a framework.",["ai"]],
+["DeepLearning.AI Agentic AI","https://www.deeplearning.ai/courses/agentic-ai","AI Agents","Intermediate","phone","Free + paid","freemium","Course","Reflection, tool use, planning, multi-agent design and evaluation. Videos free to audit; certificate paid.",["ai"]],
+["Model Context Protocol Documentation","https://modelcontextprotocol.io","AI Agents","Intermediate","phone","Free","free","Read","The official open standard connecting AI apps to data, tools and workflows.",["ai","tools"]],
+["LangChain Academy: Intro to LangGraph","https://academy.langchain.com/courses/intro-to-langgraph","AI Agents","Intermediate","laptop","Free + paid","freemium","Course","Free LangGraph course on stateful agents. Examples need model API keys, which may cost.",["ai","python"]],
+["OpenAI Agents SDK","https://openai.github.io/openai-agents-python/","AI Agents","Intermediate","laptop","Free + paid","freemium","Tool","Multi-agent framework with tools, guardrails, handoffs and tracing. Examples need an OpenAI key.",["ai","python"]],
+["CrewAI Documentation","https://docs.crewai.com/v1.15.46/en/quickstart","AI Agents","Intermediate","laptop","Free + paid","freemium","Tool","Role-based multi-agent crews. The quickstart needs LLM and search API keys.",["ai","python"]],
+["AG2 (formerly AutoGen)","https://docs.ag2.ai/docs/user-guide/quick-start/","AI Agents","Intermediate","laptop","Free + paid","freemium","Tool","Open-source multi-agent collaboration framework. Needs a model provider API key.",["ai","python"]],
+["Pydantic AI","https://pydantic.dev/docs/ai/overview/","AI Agents","Pro","laptop","Free + paid","freemium","Tool","Typed, validated agent outputs with tools, MCP and evals. Test models run without a key.",["ai","python","backend"]],
+/* Career & Internships */
+["Forage Virtual Job Simulations","https://www.theforage.com/","Career","Beginner","phone","Free for students","student","Program","Free self-paced simulations of real employer work, with certificates. Not employment, but real practice.",["start-here","opportunities"]],
+["Purdue OWL Résumé Workshop","https://OWL.Purdue.edu/owl/job_search_writing/resumes_and_vitas/resume_workshop/index.html","Career","Beginner","phone","Free","free","Guide","Build a résumé step by step, with samples and the 20-second test.",[]],
+["GitHub Docs: Customising Your Profile","https://docs.github.com/articles/customizing-your-profile","Career","Beginner","phone","Free","free","Guide","Profile README and pinned projects — your GitHub as a portfolio front door.",["opensource"]],
+["Create a LinkedIn Profile (CUNY Handbook)","https://pressbooks.cuny.edu/handbookforstudents2023/chapter/create-a-linkedin-profile/","Career","Beginner","phone","Free","free","Guide","A student walkthrough for a LinkedIn profile that does not embarrass you.",[]],
+["Jobberman","https://www.jobberman.com","Career","Beginner","phone","Free","free","Platform","Nigerian internship, graduate and entry-level roles. Free for jobseekers — beware impersonator scams.",["opportunities"]],
+["MyJobMag","https://www.myjobmag.com","Career","Beginner","phone","Free + paid","freemium","Platform","Nigerian internship, graduate, NYSC and SIWES listings. Check each listing before applying.",["opportunities"]],
+["Learn in Public (swyx)","https://swyx.io/learn-in-public","Career","Beginner","phone","Free","free","Read","Sharing your learning exhaust to build skill, network and proof of work.",["community"]],
+["Fiverr: Start Selling","https://www.fiverr.com/start_selling","Career","Beginner","phone","Free + paid","freemium","Platform","List freelance services free; the platform takes a commission on earnings. Read current terms first.",["opportunities"]],
+["Wellfound (AngelList Talent)","https://wellfound.com/candidates/overview","Career","Intermediate","phone","Free","free","Platform","Startup jobs with salary and equity shown, free for candidates. Check location and visa fit.",["opportunities"]],
+["Tech Interview Handbook","https://github.com/yangshun/tech-interview-handbook","Career","Intermediate","phone","Free","free","Read","Résumé, behavioural interviews and negotiation, organised as a free handbook.",["dsa"]],
+["Salary Negotiation (Kalzumeus)","https://www.kalzumeus.com/2012/01/23/salary-negotiation/","Career","Intermediate","phone","Free","free","Read","Why and how to negotiate an offer. US framing — adapt the principles locally.",[]],
+];
+var CLUSTERS=[
+ {name:"Build",desc:"Make websites, apps, games and things that run.",domains:["Frontend","Backend","Mobile","Game Dev","QA & Testing","Blockchain","Tools"]},
+ {name:"Data & AI",desc:"Numbers, patterns, models and agents.",domains:["Data Analysis","Data Science","AI","AI Agents","Research"]},
+ {name:"Systems & Security",desc:"How computers, networks and cloud really work.",domains:["Systems","DSA","Security","DevOps & Cloud","Embedded & IoT","Foundations","Lectures"]},
+ {name:"Design & Product",desc:"Interfaces, products and clear writing.",domains:["UI/UX","Design & Demo","Product","Tech Writing"]},
+ {name:"Career & Community",desc:"People, proof of work and your next step.",domains:["Career","Community","Open Source","Student Perks"]},
+ {name:"Opportunities",desc:"Programmes, competitions and hackathons to join.",domains:["Opportunities","Hackathons","More picks"]}
+];
+var RELATED={"Frontend":["UI/UX","Backend","Mobile"],"Backend":["Frontend","DevOps & Cloud","Security"],"Mobile":["Frontend","UI/UX","Backend"],"Game Dev":["Frontend","Systems","DSA"],"QA & Testing":["Backend","Frontend","Career"],"Blockchain":["Security","Backend","Open Source"],"Tools":["Foundations","Backend","Open Source"],"Data Analysis":["Data Science","Product","Career"],"Data Science":["Data Analysis","AI","Research"],"AI":["AI Agents","Data Science","Research"],"AI Agents":["AI","Backend","Tools"],"Research":["Data Science","AI","Tech Writing"],"Systems":["Security","DevOps & Cloud","Embedded & IoT"],"DSA":["Foundations","Career","Lectures"],"Security":["Systems","Backend","DevOps & Cloud"],"DevOps & Cloud":["Backend","Systems","Security"],"Embedded & IoT":["Systems","Game Dev","Security"],"Foundations":["Lectures","DSA","Systems"],"Lectures":["Foundations","DSA","Research"],"UI/UX":["Frontend","Design & Demo","Product"],"Design & Demo":["UI/UX","Frontend","Product"],"Product":["UI/UX","Data Analysis","Community"],"Tech Writing":["Community","Career","Research"],"Career":["Opportunities","Hackathons","Community"],"Community":["Open Source","Product","Career"],"Open Source":["Community","Hackathons","Career"],"Student Perks":["Tools","Career","Opportunities"],"Opportunities":["Hackathons","Career","Open Source"],"Hackathons":["Opportunities","Community","Career"],"More picks":["AI Agents","Backend","Systems"]};
+var START_HERE={"Dive Into Systems":1,"VisuAlgo":1,"explainshell":1,"Excalidraw":1,"Semantic Scholar":1,"GitHub Student Developer Pack":1,"The Missing Semester":1,"Vidya":1};
+function isStart(x){return x.tags.indexOf("start-here")>-1||!!START_HERE[x.name];}
+var items=R.map(function(r,i){return{id:i,name:r[0],url:r[1],domain:r[2],level:r[3],device:r[4],cost:r[5],costGroup:r[6],format:r[7],desc:r[8],tags:r[9]||[],extra:r[10]==="extra"};});
+var state={tab:null,cluster:null,query:"",expanded:{},showCount:24,saved:{},done:{},answers:{},profile:null};
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function host(u){try{return new URL(u).hostname.replace(/^www\./,"");}catch(e){return u;}}
+
+/* stats */
+(function(){
+  var free=items.filter(function(x){return x.costGroup==="free";}).length;
+  var domains={};items.forEach(function(x){domains[x.domain]=1;});
+  $("stats").innerHTML="<span><b>"+items.length+"</b> resources</span><span><b>"+(Object.keys(domains).length+1)+"</b> domains</span><span><b>"+free+"</b> truly free</span><span>tagged where paid options exist</span>";
+})();
+
+/* view switching */
+function scrollToEl(el){if(el)el.scrollIntoView({behavior:"smooth",block:"start"});}
+function showView(v){
+  $("pane-browse").hidden=v!=="browse"; $("pane-path").hidden=v!=="path";
+  $("view-browse").setAttribute("aria-selected",v==="browse");
+  $("view-path").setAttribute("aria-selected",v==="path");
+}
+$("view-browse").onclick=function(){showView("browse");scrollToEl($("clusters"));};
+$("view-path").onclick=function(){showView("path");renderSavedPreview();scrollToEl($("pane-path"));};
+$("cta-browse").onclick=function(){showView("browse");scrollToEl($("clusters"));};
+$("cta-quiz").onclick=function(){showView("path");startQuiz();};
+
+/* cards */
+function cardHTML(x,step){
+  var saved=!!state.saved[x.id], done=!!state.done[x.id];
+  return '<article class="card'+(done?" done":"")+'">'
+    +(step?'<span class="step-no">STEP '+step+"</span>":"")
+    +'<div class="card-top"><h3><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.name)+' <span class="ext" aria-hidden="true">↗</span></a></h3></div>'
+    +'<p class="desc">'+esc(x.desc)+"</p>"
+    +'<div class="tags">'
+    +(isStart(x)?'<span class="tag start">★ Start here</span>':"")
+    +(x.extra?'<span class="tag extra">Extra pick</span>':"")
+    +'<span class="tag">'+esc(x.domain)+'</span><span class="tag level">'+esc(x.level)+'</span>'
+    +'<span class="tag '+(x.costGroup==="free"?"level":"paid")+'">'+esc(x.costGroup==="free"?"Free":(x.costGroup==="student"?"Free for students":"Free + paid"))+'</span>'
+    +'<span class="tag level">'+(x.device==="phone"?"Phone OK":"Laptop")+'</span>'
+    +'<span class="tag level">'+esc(x.format)+"</span></div>"
+    +'<div class="card-foot">'
+    +'<a class="open-link" href="'+esc(x.url)+'" target="_blank" rel="noopener">Open '+esc(host(x.url))+"</a>"
+    +'<button type="button" class="mini" data-save="'+x.id+'" aria-pressed="'+saved+'">'+(saved?"Saved ✓":"Save")+"</button>"
+    +'<button type="button" class="mini" data-done="'+x.id+'" aria-pressed="'+done+'">'+(done?"Done ✓":"Mark done")+"</button>"
+    +"</div></article>";
+}
+function bindCardButtons(root){
+  Array.prototype.forEach.call(root.querySelectorAll("[data-save]"),function(b){
+    b.onclick=function(){var id=b.getAttribute("data-save");state.saved[id]=!state.saved[id];refresh();};});
+  Array.prototype.forEach.call(root.querySelectorAll("[data-done]"),function(b){
+    b.onclick=function(){var id=b.getAttribute("data-done");state.done[id]=!state.done[id];refresh();};});
+}
+function refresh(){renderGrid();if(state.profile)renderProfile();renderSavedPreview();}
+
+/* clusters + domains */
+function domainCount(d){
+  if(d==="More picks")return items.filter(function(x){return x.extra;}).length;
+  return items.filter(function(x){return x.domain===d;}).length;
+}
+function renderClusters(){
+  $("clusters").innerHTML=CLUSTERS.map(function(c,i){
+    var n=c.domains.reduce(function(a,d){return a+(d==="More picks"?0:domainCount(d));},0);
+    return '<button type="button" class="cluster" data-cluster="'+i+'" aria-expanded="'+(state.cluster===i)+'"><h3>'+esc(c.name)+'</h3><p>'+esc(c.desc)+'</p><span class="n">'+c.domains.length+' domains · '+n+' resources</span></button>';
+  }).join("");
+  Array.prototype.forEach.call($("clusters").querySelectorAll("[data-cluster]"),function(b){
+    b.onclick=function(){
+      var i=+b.getAttribute("data-cluster");
+      state.cluster=state.cluster===i?null:i;
+      renderClusters();renderDomainChips();
+      if(state.cluster!==null)scrollToEl($("domain-chips"));
+    };});
+}
+function renderDomainChips(){
+  var box=$("domain-chips");
+  if(state.cluster===null){box.innerHTML="";return;}
+  var c=CLUSTERS[state.cluster];
+  box.innerHTML=c.domains.map(function(d){
+    return '<button type="button" class="tab" data-domain="'+esc(d)+'" aria-selected="'+(state.tab===d)+'">'+esc(d)+'<span class="n">'+domainCount(d)+"</span></button>";
+  }).join("");
+  Array.prototype.forEach.call(box.querySelectorAll("[data-domain]"),function(b){
+    b.onclick=function(){openDomain(b.getAttribute("data-domain"));};});
+}
+function openDomain(d){
+  state.tab=d;state.query="";$("hero-q").value="";$("sticky-q").value="";
+  state.expanded={};state.showCount=24;
+  renderDomainChips();renderGrid();
+  scrollToEl($("results"));
+}
+function filtersActive(){return !!($("f-level").value||$("f-cost").value||$("f-device").value);}
+function filtered(){
+  var q=state.query.trim().toLowerCase(), lv=$("f-level").value, co=$("f-cost").value, dv=$("f-device").value;
+  return items.filter(function(x){
+    if(state.tab==="More picks"&&!x.extra)return false;
+    if(state.tab&&state.tab!=="More picks"&&x.domain!==state.tab)return false;
+    if(lv&&x.level!==lv)return false;
+    if(co&&x.costGroup!==co)return false;
+    if(dv&&x.device!==dv)return false;
+    if(q){var hay=(x.name+" "+x.desc+" "+x.domain+" "+x.format+" "+x.level+" "+x.tags.join(" ")).toLowerCase();
+      var words=q.split(/\s+/);
+      for(var i=0;i<words.length;i++)if(hay.indexOf(words[i])===-1)return false;}
+    return true;
+  });
+}
+function levelSection(title,list){
+  if(!list.length)return "";
+  var open=!!state.expanded[title];
+  var shown=open?list:list.slice(0,6);
+  var html='<section class="level-sec"><h3>'+esc(title)+' <span class="n">'+list.length+" resource"+(list.length===1?"":"s")+"</span></h3>"
+    +'<div class="grid">'+shown.map(function(x){return cardHTML(x);}).join("")+"</div>";
+  if(list.length>6)html+='<button type="button" class="btn show-more" data-expand="'+esc(title)+'">'+(open?"Show fewer":"Show all "+list.length+" "+esc(title.toLowerCase()))+"</button>";
+  return html+"</section>";
+}
+function renderGrid(){
+  var q=state.query.trim();
+  var title,sub;
+  if(q){title="Results for “"+q+"”";sub="Matching resources across the whole library.";}
+  else if(state.tab){title=state.tab;sub="Start with the ★ picks, then work down the levels. Everything here is free to learn or use; paid options are tagged.";}
+  else{title="Start here";sub="A few good first doors into the library. Search above for anything specific, or pick an area to see its domains.";}
+  $("results-title").textContent=title;
+  $("results-sub").textContent=sub;
+  var rel=(state.tab&&RELATED[state.tab])||[];
+  $("related").innerHTML=rel.length?'<span>Connects to</span>'+rel.map(function(d){
+    return '<button type="button" class="tab" data-related="'+esc(d)+'">'+esc(d)+'<span class="n">'+domainCount(d)+"</span></button>";}).join(""):"";
+  Array.prototype.forEach.call($("related").querySelectorAll("[data-related]"),function(b){
+    b.onclick=function(){
+      var d=b.getAttribute("data-related");
+      CLUSTERS.forEach(function(c,i){if(c.domains.indexOf(d)>-1)state.cluster=i;});
+      renderClusters();openDomain(d);
+    };});
+  var body=$("results-body"), list;
+  if(!q&&!state.tab&&!filtersActive()){
+    list=items.filter(isStart);
+    var picks=["Cisco Data Analytics Essentials","MDN Learn Web Development","Harvard CS50x","Hugging Face AI Agents Course","picoCTF","Godot: Step by Step","Forage Virtual Job Simulations","DevCareer","Elements of AI"];
+    var chosen=picks.map(function(n){return items.filter(function(x){return x.name===n;})[0];}).filter(Boolean);
+    $("countline").textContent=items.length+" resources in the library · "+items.filter(function(x){return x.costGroup==="free";}).length+" truly free";
+    body.innerHTML='<div class="grid">'+chosen.map(function(x){return cardHTML(x);}).join("")+"</div>";
+    $("empty").hidden=true;
+  }else if(!q&&state.tab&&!filtersActive()){
+    list=filtered();
+    var freeN=list.filter(function(x){return x.costGroup==="free";}).length;
+    $("countline").textContent=list.length+" resources · "+freeN+" truly free"+(list.length-freeN?" · "+(list.length-freeN)+" tagged Free + paid / students":"");
+    var starts=list.filter(isStart);
+    if(!starts.length)starts=list.filter(function(x){return x.level==="Beginner";}).slice(0,3);
+    var rest=list.filter(function(x){return starts.indexOf(x)===-1;});
+    body.innerHTML=levelSection("★ Start here",starts)
+      +levelSection("Beginner",rest.filter(function(x){return x.level==="Beginner";}))
+      +levelSection("Intermediate",rest.filter(function(x){return x.level==="Intermediate";}))
+      +levelSection("Pro",rest.filter(function(x){return x.level==="Pro";}));
+    $("empty").hidden=list.length>0;
+  }else{
+    list=filtered();
+    var freeN2=list.filter(function(x){return x.costGroup==="free";}).length;
+    $("countline").textContent=list.length+" matching · "+freeN2+" truly free";
+    var shown=list.slice(0,state.showCount);
+    body.innerHTML='<div class="grid">'+shown.map(function(x){return cardHTML(x);}).join("")+"</div>"
+      +(list.length>shown.length?'<button type="button" class="btn show-more" id="show-more">Show more ('+(list.length-shown.length)+' left)</button>':"");
+    $("empty").hidden=list.length>0;
+    var sm=$("show-more");
+    if(sm)sm.onclick=function(){state.showCount+=24;renderGrid();};
+  }
+  Array.prototype.forEach.call(body.querySelectorAll("[data-expand]"),function(b){
+    b.onclick=function(){var t=b.getAttribute("data-expand");state.expanded[t]=!state.expanded[t];renderGrid();};});
+  bindCardButtons(body);
+}
+["f-level","f-cost","f-device"].forEach(function(id){$(id).addEventListener("input",function(){state.showCount=24;renderGrid();});});
+$("filter-toggle").onclick=function(){
+  var p=$("filters-panel"),open=p.hidden;
+  p.hidden=!open;$("filter-toggle").setAttribute("aria-expanded",open);
+  $("filter-toggle").textContent=open?"Hide filters":"Filters";
+};
+$("clear-filters").onclick=function(){
+  $("f-level").value="";$("f-cost").value="";$("f-device").value="";
+  state.query="";$("hero-q").value="";$("sticky-q").value="";state.showCount=24;renderGrid();
+};
+/* search */
+function setQuery(v,source){
+  state.query=v;state.showCount=24;
+  if(source!=="hero")$("hero-q").value=v;
+  if(source!=="sticky")$("sticky-q").value=v;
+  if(v.trim()){showView("browse");}
+  renderGrid();
+}
+function suggestions(v){
+  var box=$("suggest"),q=v.trim().toLowerCase();
+  if(q.length<2){box.hidden=true;box.innerHTML="";return;}
+  var doms=[];CLUSTERS.forEach(function(c){c.domains.forEach(function(d){if(d.toLowerCase().indexOf(q)>-1)doms.push(d);});});
+  var res=items.filter(function(x){return x.name.toLowerCase().indexOf(q)>-1;}).slice(0,6);
+  var html=doms.slice(0,3).map(function(d){return '<button type="button" data-sug-domain="'+esc(d)+'"><span>'+esc(d)+'</span><span class="kind">Domain · '+domainCount(d)+"</span></button>";}).join("")
+    +res.map(function(x){return '<button type="button" data-sug-name="'+esc(x.name)+'"><span>'+esc(x.name)+'</span><span class="kind">'+esc(x.domain)+"</span></button>";}).join("");
+  box.innerHTML=html;box.hidden=!html;
+  Array.prototype.forEach.call(box.querySelectorAll("[data-sug-domain]"),function(b){
+    b.onclick=function(){box.hidden=true;var d=b.getAttribute("data-sug-domain");
+      CLUSTERS.forEach(function(c,i){if(c.domains.indexOf(d)>-1)state.cluster=i;});
+      renderClusters();openDomain(d);};});
+  Array.prototype.forEach.call(box.querySelectorAll("[data-sug-name]"),function(b){
+    b.onclick=function(){box.hidden=true;setQuery(b.getAttribute("data-sug-name"),"hero");scrollToEl($("results"));};});
+}
+$("hero-q").addEventListener("input",function(){setQuery(this.value,"hero");suggestions(this.value);});
+$("hero-q").addEventListener("keydown",function(e){if(e.key==="Enter"){$("suggest").hidden=true;scrollToEl($("results"));}});
+$("hero-q").addEventListener("blur",function(){setTimeout(function(){$("suggest").hidden=true;},180);});
+$("sticky-q").addEventListener("input",function(){setQuery(this.value,"sticky");});
+$("sticky-q").addEventListener("keydown",function(e){if(e.key==="Enter")scrollToEl($("results"));});
+renderClusters();renderDomainChips();renderGrid();
+
+
+/* ---------- quiz ---------- */
+var QUESTIONS=[
+ {key:"experience",q:"Where are you right now?",sub:"Be honest — this sets your starting level, not your worth.",
+  opts:[["never","I have never written code","Complete beginner"],["tutorials","I have followed tutorials","I can copy and tweak code"],["projects","I have built small projects","Things that run, mostly on my own"],["deployed","I have deployed something real","Other people have used it"]]},
+ {key:"device",q:"What will you learn on?",sub:"This filters out anything your device cannot run.",
+  opts:[["phone","Phone only","No regular laptop access"],["shared","A shared or borrowed laptop","Some hours a week on it"],["own","My own laptop","I can install things freely"]]},
+ {key:"time",q:"How much time and data can you give it weekly?",sub:"Small and steady beats a heroic weekend.",
+  opts:[["low","Under 3 hours, data is tight","Mostly reading, light pages"],["mid","3–7 hours, data is okay","A few sessions a week"],["high","7+ hours, data is fine","I can go deep"]]},
+ {key:"taste",q:"What sounds most satisfying?",sub:"Pick the one you would still enjoy on a tired day.",
+  opts:[["visual","Seeing something beautiful appear fast","Pages, interfaces, design"],["logic","Logic and data behind the scenes","APIs, databases, how apps work"],["numbers","Numbers, spreadsheets and finding patterns","Reports, dashboards, decisions from data"],["intelligent","Maths and intelligent systems","Models, data, AI"],["agents","Building assistants that use tools","AI agents, automation, MCP"],["apps","Apps people carry, or games","Mobile apps and game development"],["people","People, products and communities","Product, community, helping users"],["underneath","Knowing how computers work underneath","Operating systems, networks, security"]]},
+ {key:"goal",q:"What is this for, mainly?",sub:"Your goal decides what goes first in your path.",
+  opts:[["courses","Pass my courses well","School first"],["freelance","Freelance or earn from skills","Clients and paid work"],["internship","Get an internship","CV, GitHub, interviews"],["product","Build my own product","Ship something of mine"]]},
+ {key:"style",q:"How do you learn best?",sub:"We will favour resources in this format.",
+  opts:[["build","By building and breaking things","Hands on the keyboard"],["read","By reading and taking notes","Books, articles, docs"],["play","Through games and challenges","Points, levels, puzzles"],["watch","By watching someone do it","Courses and walkthroughs"]]},
+ {key:"maths",q:"How do you feel about maths?",sub:"Mainly matters for AI and DSA — no wrong answer.",
+  opts:[["avoid","I avoid it where I can","Keep it practical"],["okay","I can manage what is needed","School maths is fine"],["love","I genuinely enjoy it","Bring on the hard problems"]]},
+ {key:"pace",q:"Quick wins or deep foundations?",sub:"Both work. This sets the order of your first steps.",
+  opts:[["quick","Something working, quickly","Motivation first, theory after"],["balanced","A mix of both","Build, then understand"],["deep","Deep fundamentals first","Slow now, fast later"]]}
+];
+var qIndex=0;
+function startQuiz(){
+  qIndex=0;state.answers={};
+  $("path-start").hidden=true;$("profile-box").hidden=true;$("quiz-box").hidden=false;
+  renderQuestion();
+  scrollToEl($("quiz-box"));
+}
+$("start-quiz").onclick=startQuiz;
+function renderQuestion(){
+  var item=QUESTIONS[qIndex], pct=Math.round((qIndex)/QUESTIONS.length*100);
+  $("quiz-box").innerHTML=
+    '<div class="progress" aria-hidden="true"><i style="width:'+pct+'%"></i></div>'
+    +'<p class="qmeta">Question '+(qIndex+1)+" of "+QUESTIONS.length+"</p>"
+    +"<h2>"+esc(item.q)+'</h2><p class="qsub">'+esc(item.sub)+"</p>"
+    +'<div class="opts">'+item.opts.map(function(o){
+        return '<button type="button" class="opt" data-val="'+o[0]+'" aria-pressed="'+(state.answers[item.key]===o[0])+'">'+esc(o[1])+"<small>"+esc(o[2])+"</small></button>";
+      }).join("")+"</div>"
+    +'<div class="quiz-nav"><button type="button" class="btn" id="q-back" '+(qIndex===0?"disabled":"")+">Back</button>"
+    +'<button type="button" class="btn" id="q-skip">Skip quiz, just browse</button></div>';
+  Array.prototype.forEach.call($("quiz-box").querySelectorAll(".opt"),function(b){
+    b.onclick=function(){
+      state.answers[item.key]=b.getAttribute("data-val");
+      if(qIndex<QUESTIONS.length-1){qIndex++;renderQuestion();}
+      else finishQuiz();
+    };});
+  $("q-back").onclick=function(){if(qIndex>0){qIndex--;renderQuestion();}};
+  $("q-skip").onclick=function(){$("quiz-box").hidden=true;$("path-start").hidden=false;showView("browse");scrollToEl($("clusters"));};
+}
+
+/* ---------- scoring ---------- */
+var TRACKS={
+ "Frontend":{domain:"Frontend",tags:["frontend"],blurb:"You like seeing results. Frontend turns effort into something visible fast, and every product needs someone who can build the part users touch."},
+ "Backend":{domain:"Backend",tags:["backend"],blurb:"You like logic and data. Backend is where apps actually work — APIs, databases, auth — and it is what most internships and freelance gigs quietly run on."},
+ "AI":{domain:"AI",tags:["ai"],blurb:"You are drawn to intelligent systems. AI rewards maths comfort and patience, and the fastest way in is using models, then learning how they work."},
+ "Systems":{domain:"Systems",tags:["systems"],blurb:"You want to know how the machine really works. Systems knowledge is rare, durable, and makes every other area easier."},
+ "Security":{domain:"Security",tags:["security"],blurb:"You like pulling things apart. Security turns that instinct into a skill, starting from Linux and how systems fail."},
+ "DSA & Foundations":{domain:"DSA",tags:["dsa","foundations"],blurb:"You want the fundamentals solid. DSA and core CS are what interviews test and what every other track quietly depends on."},
+ "Data Analysis":{domain:"Data Analysis",tags:["data","sql"],blurb:"You like patterns in numbers. Data analysis turns spreadsheets and SQL into answers people act on — and it is one of the fastest routes to useful, paid work."},
+ "Data Science":{domain:"Data Science",tags:["data","python","ai"],blurb:"You want to go from describing data to predicting with it. Data science builds on analysis with Python, statistics and machine learning."},
+ "AI Agents":{domain:"AI Agents",tags:["agents","ai"],blurb:"You want to build assistants that do things, not just chat. Agents combine models with tools, memory and guardrails — new, practical and in demand."},
+ "Mobile":{domain:"Mobile",tags:["mobile"],blurb:"You want to build what people carry. Mobile apps put your work in pockets, and one codebase can now reach both Android and iOS."},
+ "Game Dev":{domain:"Game Dev",tags:["game"],blurb:"You learn by making worlds. Game development teaches programming, maths and design at once — start small and finish games."},
+ "UI/UX":{domain:"UI/UX",tags:["design","frontend"],blurb:"You notice how things feel to use. UI/UX turns that eye into research, flows and interfaces people understand instantly."},
+ "DevOps & Cloud":{domain:"DevOps & Cloud",tags:["cloud","systems"],blurb:"You like making things run reliably for everyone. DevOps and cloud skills sit behind every serious product."},
+ "Product & Community":{domain:"Product",tags:["product","community"],blurb:"You think about people first. Product and community work decides what gets built and who it gathers — technical enough to be dangerous, human enough to matter."}
+};
+function scoreTracks(a){
+  var s={};Object.keys(TRACKS).forEach(function(t){s[t]=0;});
+  var taste={visual:["Frontend",5],logic:["Backend",5],numbers:["Data Analysis",5],intelligent:["AI",5],agents:["AI Agents",6],apps:["Mobile",5],people:["Product & Community",5],underneath:["Systems",4]};
+  if(taste[a.taste])s[taste[a.taste][0]]+=taste[a.taste][1];
+  if(a.taste==="visual")s["UI/UX"]+=3;
+  if(a.taste==="numbers")s["Data Science"]+=3;
+  if(a.taste==="intelligent"){s["Data Science"]+=3;s["AI Agents"]+=2;}
+  if(a.taste==="agents")s["AI"]+=3;
+  if(a.taste==="apps")s["Game Dev"]+=3;
+  if(a.taste==="people")s["UI/UX"]+=2;
+  if(a.taste==="underneath"){s["Security"]+=3;s["DevOps & Cloud"]+=2;}
+  if(a.maths==="love"){s["AI"]+=3;s["DSA & Foundations"]+=3;s["Data Science"]+=3;}
+  if(a.maths==="okay"){s["AI"]+=1;s["DSA & Foundations"]+=1;s["Data Science"]+=1;}
+  if(a.maths==="avoid"){s["Frontend"]+=2;s["Data Analysis"]+=2;s["AI"]-=2;s["Data Science"]-=2;}
+  if(a.goal==="freelance"){s["Frontend"]+=3;s["Backend"]+=2;s["Data Analysis"]+=2;s["UI/UX"]+=2;}
+  if(a.goal==="product"){s["Backend"]+=2;s["Frontend"]+=2;s["Product & Community"]+=2;s["Mobile"]+=1;}
+  if(a.goal==="internship"){s["DSA & Foundations"]+=3;s["Backend"]+=1;s["Data Analysis"]+=1;}
+  if(a.goal==="courses"){s["DSA & Foundations"]+=2;s["Systems"]+=1;}
+  if(a.pace==="quick"){s["Frontend"]+=2;s["Backend"]+=1;s["Data Analysis"]+=1;}
+  if(a.pace==="deep"){s["Systems"]+=2;s["DSA & Foundations"]+=2;s["Data Science"]+=1;}
+  if(a.device==="phone"){s["Systems"]-=1;s["Mobile"]-=2;s["Game Dev"]-=2;s["Frontend"]+=1;s["Data Analysis"]+=1;s["Product & Community"]+=1;}
+  if(a.experience==="never"){s["DSA & Foundations"]+=1;s["Frontend"]+=1;s["Data Analysis"]+=1;}
+  if(a.experience==="deployed"){s["Systems"]+=1;s["Security"]+=1;s["AI"]+=1;s["AI Agents"]+=1;s["DevOps & Cloud"]+=1;}
+  return Object.keys(s).sort(function(x,y){return s[y]-s[x];});
+}
+function stageOf(a){
+  return {never:["Complete beginner","Beginner"],tutorials:["Tutorial stage","Beginner"],
+    projects:["Building projects","Intermediate"],deployed:["Shipping real things","Pro"]}[a.experience]||["Beginner","Beginner"];
+}
+function pathFor(track,a){
+  var t=TRACKS[track], stage=stageOf(a)[1];
+  var levelRank={Beginner:0,Intermediate:1,Pro:2};
+  var styleFormat={build:["Build","Tool","Practice"],read:["Read","Course","Book","Guide"],play:["Game","Build","Platform"],watch:["Course","Lecture","Read"]}[a.style]||[];
+  var scored=items.map(function(x){
+    var sc=0;
+    if(x.domain===t.domain)sc+=6;
+    if((RELATED[t.domain]||[]).indexOf(x.domain)>-1)sc+=3;
+    if(isStart(x)&&stage==="Beginner")sc+=2;
+    x.tags.forEach(function(tag){if(t.tags.indexOf(tag)>-1)sc+=3;});
+    if(x.domain==="Foundations"&&stage==="Beginner")sc+=2;
+    if(x.domain==="Student Perks")sc+=1;
+    var dl=Math.abs(levelRank[x.level]-levelRank[stage]);
+    sc+=dl===0?3:(dl===1?1:-3);
+    if(a.device==="phone"&&x.device==="laptop")sc-=6;
+    if(a.device==="shared"&&x.device==="laptop")sc-=1;
+    if(a.time==="low"&&x.costGroup!=="free")sc-=2;
+    if(styleFormat.indexOf(x.format)>-1)sc+=2;
+    if(a.goal==="internship"&&(x.domain==="Open Source"||x.domain==="DSA"||x.domain==="Career"||x.domain==="Opportunities"))sc+=2;
+    if(a.goal==="courses"&&(x.domain==="Foundations"||x.domain==="Research"))sc+=1;
+    if(a.pace==="quick"&&(x.format==="Game"||x.format==="Tool"))sc+=1;
+    if(a.pace==="deep"&&(x.format==="Read"||x.format==="Course"))sc+=1;
+    return{x:x,sc:sc};
+  }).filter(function(o){return o.sc>0;}).sort(function(p,q){return q.sc-p.sc||levelRank[p.x.level]-levelRank[q.x.level];});
+  /* keep the path focused: top 12, beginner-friendly order */
+  var top=scored.slice(0,12).map(function(o){return o.x;});
+  top.sort(function(p,q){return levelRank[p.level]-levelRank[q.level];});
+  return top;
+}
+function firstWeek(track,a,path){
+  var phone=a.device==="phone";
+  var mins=a.time==="low"?"25 minutes":(a.time==="high"?"90 minutes":"45 minutes");
+  var first=path[0], second=path[1]||path[0], third=path[2]||path[0];
+  return [
+    "Set up: claim the GitHub Student Developer Pack if you have a student email, and save this path (copy or download it below).",
+    "Open "+first.name+" and spend "+mins+" on it. Do not finish it — just start properly.",
+    "Continue "+first.name+". Write down 3 things you now understand that you did not yesterday.",
+    "Rest or catch up. If you have energy, peek at "+second.name+" for 15 minutes.",
+    "Start "+second.name+" for "+mins+"."+(phone?" Everything in your path works on your phone.":""),
+    "Build or practise something tiny from what you covered. Ugly and finished beats perfect and planned.",
+    "Review the week, mark steps done here, then begin "+third.name+" next week."
+  ];
+}
+function finishQuiz(){
+  var ranked=scoreTracks(state.answers);
+  state.profile={track:ranked[0],runner:ranked[1],answers:Object.assign({},state.answers)};
+  $("quiz-box").hidden=true;$("profile-box").hidden=false;
+  renderProfile();
+  scrollToEl($("profile-box"));
+}
+function renderSavedPreview(){
+  var saved=items.filter(function(x){return state.saved[x.id];});
+  var box=$("saved-preview");
+  if(!box)return;
+  box.innerHTML=saved.length?'<section class="block"><h3>Saved resources ('+saved.length+')</h3><p>These are kept in this tab. Take the quiz to fold them into a full path.</p><div class="pathlist">'+saved.map(function(x){return cardHTML(x);}).join("")+"</div></section>"
+    :'<section class="block"><h3>Saved resources</h3><p>Nothing saved yet. Tap “Save” on any resource and it will wait for you here, in this tab.</p></section>';
+  bindCardButtons(box);
+}
+function renderProfile(){
+  var p=state.profile;if(!p)return;
+  var a=p.answers, stage=stageOf(a), path=pathFor(p.track,a), days=firstWeek(p.track,a,path);
+  var doneCount=path.filter(function(x){return state.done[x.id];}).length;
+  var deviceLabel={phone:"Phone only",shared:"Shared laptop",own:"Own laptop"}[a.device]||"—";
+  var goalLabel={courses:"Pass courses",freelance:"Freelance",internship:"Internship",product:"Own product"}[a.goal]||"—";
+  var timeLabel={low:"Under 3 hrs/week",mid:"3–7 hrs/week",high:"7+ hrs/week"}[a.time]||"—";
+  $("profile-box").innerHTML=
+    '<div class="profile-head"><p class="eyebrow">Your path</p>'
+    +"<h2>"+esc(p.track)+" — starting as: "+esc(stage[0].toLowerCase())+"</h2>"
+    +'<p class="why">'+esc(TRACKS[p.track].blurb)+"</p>"
+    +'<div class="facts">'
+    +'<span class="fact"><b>Stage</b>'+esc(stage[0])+"</span>"
+    +'<span class="fact"><b>Device</b>'+esc(deviceLabel)+"</span>"
+    +'<span class="fact"><b>Time</b>'+esc(timeLabel)+"</span>"
+    +'<span class="fact"><b>Goal</b>'+esc(goalLabel)+"</span>"
+    +'<span class="fact"><b>Progress</b>'+doneCount+" of "+path.length+" done</span>"
+    +"</div></div>"
+    +'<section class="block"><h3>Your first 7 days</h3><p>One small step a day. Adjust the minutes to your real life — showing up is the point.</p>'
+    +'<div class="days">'+days.map(function(d,i){return '<div class="day"><span class="d">Day '+(i+1)+"</span><p>"+esc(d)+"</p></div>";}).join("")+"</div></section>"
+    +'<section class="block"><h3>Your resources, in order</h3><p>Work top to bottom. Save what you want to return to, mark steps done as you finish them.</p>'
+    +'<div class="pathlist">'+path.map(function(x,i){return cardHTML(x,i+1);}).join("")+"</div></section>"
+    +'<section class="block"><div class="runner"><p><strong>Runner-up track: '+esc(p.runner)+'.</strong> '+esc(TRACKS[p.runner].blurb)+'</p>'
+    +'<button type="button" class="btn" id="switch-track">Switch to '+esc(p.runner)+"</button></div></section>"
+    +'<div class="actions-row">'
+    +'<button type="button" class="btn primary" id="copy-path">Copy my path</button>'
+    +'<button type="button" class="btn" id="download-path">Download as text</button>'
+    +'<button type="button" class="btn" id="retake">Retake / adjust quiz</button>'
+    +"</div>"
+    +'<p class="note" id="path-note">Your path, saves and progress live in this tab — copy or download it to keep it after you close the page.</p>';
+  bindCardButtons($("profile-box"));
+  $("switch-track").onclick=function(){var old=p.track;p.track=p.runner;p.runner=old;renderProfile();scrollToEl($("profile-box"));};
+  $("retake").onclick=startQuiz;
+  $("copy-path").onclick=function(){
+    var text=pathText(p,path,days);
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){$("path-note").textContent="Copied. Paste it into your notes or WhatsApp to keep it.";},
+        function(){$("path-note").textContent="Copy was blocked here — use Download instead.";});
+    }else{$("path-note").textContent="Copy is not available here — use Download instead.";}
+  };
+  $("download-path").onclick=function(){
+    var blob=new Blob([pathText(p,path,days)],{type:"text/plain"});
+    var aEl=document.createElement("a");aEl.href=URL.createObjectURL(blob);
+    aEl.download="my-tech-path.txt";document.body.appendChild(aEl);aEl.click();aEl.remove();
+    setTimeout(function(){URL.revokeObjectURL(aEl.href);},2000);
+  };
+}
+function pathText(p,path,days){
+  var lines=["My tech path — "+p.track,"Stage: "+stageOf(p.answers)[0],"","First 7 days:"];
+  days.forEach(function(d,i){lines.push("Day "+(i+1)+": "+d);});
+  lines.push("","Resources in order:");
+  path.forEach(function(x,i){lines.push((i+1)+". "+x.name+" ("+x.level+", "+x.cost+") — "+x.url);});
+  lines.push("","Runner-up track: "+p.runner);
+  return lines.join("\n");
+}
+/* back to top: only after scrolling well down */
+(function(){
+  var btn=$("to-top");
+  function onScroll(){
+    var y=window.scrollY||document.documentElement.scrollTop||0;
+    var show=y>window.innerHeight*1.6;btn.hidden=!show;btn.classList.toggle("show",show);
+  }
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+  btn.onclick=function(){window.scrollTo({top:0,behavior:"smooth"});};
+})();
+
+/* hamburger menu */
+(function(){
+  var btn=$("menu-btn"),panel=$("menu-panel"),note=$("menu-note");
+  function close(){panel.hidden=true;btn.setAttribute("aria-expanded","false");}
+  btn.onclick=function(e){e.stopPropagation();var open=panel.hidden;panel.hidden=!open;btn.setAttribute("aria-expanded",open);};
+  document.addEventListener("click",function(e){if(!panel.hidden&&!panel.contains(e.target))close();});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")close();});
+  function showNote(title,body){
+    note.innerHTML="<h3>"+esc(title)+"</h3><p>"+esc(body)+'</p><button type="button" class="btn" id="note-close">Close</button>';
+    note.hidden=false;
+    $("note-close").onclick=function(){note.hidden=true;};
+    scrollToEl(note);
+  }
+  function goDomain(d){
+    CLUSTERS.forEach(function(c,i){if(c.domains.indexOf(d)>-1)state.cluster=i;});
+    showView("browse");renderClusters();openDomain(d);
+  }
+  function showTeam(forSuggest){
+    var slots="";
+    for(var i=0;i<4;i++)slots+='<div class="team-slot"><span><b>Name to be added</b>Role to be added</span><span>WhatsApp to be added</span></div>';
+    note.innerHTML="<h3>Software Directorate team</h3><p>"
+      +(forSuggest?"Suggestions and broken-link reports will go to the team on WhatsApp once contacts are added. ":"Questions and support will go to the team on WhatsApp once contacts are added. ")
+      +"Contacts to be added by the directorate — names, roles and WhatsApp numbers will appear here.</p>"
+      +slots+'<p style="margin-top:12px"><button type="button" class="btn" id="note-close">Close</button></p>';
+    note.hidden=false;
+    $("note-close").onclick=function(){note.hidden=true;};
+    scrollToEl(note);
+  }
+  Array.prototype.forEach.call(panel.querySelectorAll("[data-menu]"),function(b){
+    b.onclick=function(){
+      var k=b.getAttribute("data-menu");
+      if(k!=="theme"){close();note.hidden=true;}
+      if(k==="search"){showView("browse");scrollToEl($("hero-q"));setTimeout(function(){$("hero-q").focus();},450);}
+      else if(k==="quiz"){showView("path");startQuiz();}
+      else if(k==="browse"){showView("browse");scrollToEl($("clusters"));}
+      else if(k==="path"){showView("path");renderSavedPreview();scrollToEl($("pane-path"));}
+      else if(k==="opportunities")goDomain("Opportunities");
+      else if(k==="community")goDomain("Community");
+      else if(k==="saved"){showView("path");renderSavedPreview();scrollToEl($("saved-preview"));}
+      else if(k==="about")showNote("About Tech Resources","Tech Resources, from the Office of the Software Directors, NACOS KWASU Chapter — a directory for every path in tech: programming, data, AI, design, product, community, career and opportunities. Search for a topic, pick an area, or take the 8-question quiz for a personal path. Resources are free to learn or use; anything with paid options is tagged “Free + paid”. Start with the ★ picks in any domain.");
+      else if(k==="team"||k==="suggest")showTeam(k==="suggest");
+      else if(k==="theme"){
+        var root=document.documentElement;
+        var dark=root.getAttribute("data-theme")==="dark";
+        root.setAttribute("data-theme",dark?"light":"dark");
+        $("theme-toggle").textContent=dark?"Switch to dark mode":"Switch to light mode";
+      }
+    };});
+})();
+renderSavedPreview();
+</script>
+</body>
+</html>
