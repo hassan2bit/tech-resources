@@ -179,8 +179,35 @@ footer .foot-close{margin-top:14px;color:#1e4630;font-weight:700;font-size:clamp
 .cluster p{margin:0;color:var(--muted);font-size:14px}
 .cluster .n{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted)}
 .cluster[aria-expanded="true"]{border-color:var(--green)}
-.domain-chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
-.results-head{margin:26px 0 6px;scroll-margin-top:120px}
+.areas-head{margin:22px 0 2px;scroll-margin-top:150px}
+@media(min-width:720px){.areas-head{scroll-margin-top:92px}}
+.areas-head h2{font-size:clamp(24px,4.5vw,34px);margin:0 0 6px;line-height:1.15}
+.areas-head p{color:var(--muted);margin:0;max-width:62ch}
+.cluster{display:flex;flex-direction:column;gap:2px;width:100%}
+.cluster .cluster-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px}
+.cluster .go{font-weight:600;font-size:14px;color:var(--green)}
+:root[data-theme="dark"] .cluster .go{color:#7fd6a4}
+.cluster:hover{border-color:var(--green)}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted);margin:20px 0 14px}
+.crumbs button{border:0;background:transparent;padding:6px 2px;min-height:36px;font:inherit;color:var(--green);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+:root[data-theme="dark"] .crumbs button{color:#7fd6a4}
+.crumbs .here{color:var(--ink);font-weight:600;padding:6px 2px}
+.back-btn{min-height:44px;padding:9px 16px;border-radius:999px;border:1.5px solid var(--ink);background:var(--panel);font-weight:600;margin-bottom:16px}
+.view-head h2{font-size:clamp(28px,5.5vw,42px);margin:0 0 8px;line-height:1.1}
+.view-head>p{color:var(--muted);margin:0 0 6px;max-width:62ch;font-size:16.5px}
+.view-head .meta{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted)}
+.domain-list{display:grid;gap:10px;margin:20px 0 6px}
+@media(min-width:860px){.domain-list{grid-template-columns:1fr 1fr}}
+.domain-row{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:16px;min-height:44px}
+.domain-row:hover{border-color:var(--green)}
+.domain-row .main{flex:1;min-width:0}
+.domain-row h3{margin:0 0 3px;font-size:18px}
+.domain-row p{margin:0 0 7px;color:var(--muted);font-size:14.5px}
+.domain-row .meta{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted);display:block;line-height:1.6}
+.domain-row .chev{font-size:26px;line-height:1;color:var(--green);font-weight:600;flex:none}
+:root[data-theme="dark"] .domain-row .chev{color:#7fd6a4}
+.saved-link{margin-top:16px}
+.results-head{margin:0 0 6px;scroll-margin-top:150px}
 .results-head h2{font-size:clamp(24px,4.5vw,34px);margin:0 0 6px;line-height:1.15}
 .results-head p{color:var(--muted);margin:0 0 12px;max-width:62ch}
 .related{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 4px}
@@ -195,6 +222,31 @@ footer .foot-close{margin-top:14px;color:#1e4630;font-weight:700;font-size:clamp
 #pane-path,#quiz-box,#profile-box,.quiz{scroll-margin-top:120px}
 #to-top{position:fixed;right:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:40;min-height:42px;padding:9px 15px;border-radius:999px;border:1.5px solid var(--ink);background:var(--panel);color:var(--ink);font-size:13.5px;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.22);opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .25s,transform .25s}
 #to-top.show{opacity:1;pointer-events:auto;transform:none}
+.tour-overlay{position:fixed;inset:0;z-index:80;background:rgba(10,18,13,.55);display:flex;align-items:center;justify-content:center;padding:18px;padding-bottom:max(18px,env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.tour-card{background:var(--panel);color:var(--ink);border:1.5px solid var(--line);border-radius:20px;width:min(440px,100%);max-height:calc(100dvh - 36px);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.tour-top{display:flex;align-items:center;justify-content:space-between;padding:14px 18px 0}
+.tour-top .eyebrow{margin:0}
+.tour-close{min-width:44px;min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:transparent;font-size:18px;line-height:1}
+.tour-viewport{overflow:hidden;touch-action:pan-y;cursor:grab}
+.tour-viewport:active{cursor:grabbing}
+.tour-track{display:flex;transition:transform .32s ease}
+.tour-slide{flex:0 0 100%;padding:10px 22px 6px;overflow-y:auto}
+.tour-slide[aria-hidden="true"]{visibility:hidden}
+.tour-slide h2{font-size:clamp(24px,6vw,30px);line-height:1.15;margin:0 0 12px}
+.tour-slide p{color:var(--muted);margin:0 0 14px;font-size:16px}
+.tour-slide p b{color:var(--ink)}
+.tour-stats{display:flex;flex-wrap:wrap;gap:8px 20px;font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted);margin:4px 0 16px}
+.tour-stats b{color:var(--ink);font-size:17px}
+.tour-steps{display:grid;gap:12px;margin:0 0 16px;padding:0;list-style:none}
+.tour-steps li{display:flex;gap:12px;align-items:flex-start}
+.tour-steps .no{font-family:"IBM Plex Mono",monospace;font-weight:600;color:var(--green-ink);background:var(--green);border-radius:50%;width:28px;height:28px;flex:none;display:flex;align-items:center;justify-content:center;font-size:14px;margin-top:1px}
+.tour-steps p{margin:0;font-size:15.5px}
+.tour-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px 18px}
+.tour-skip{min-height:44px;padding:9px 10px;border:0;background:transparent;font-weight:600;color:var(--muted)}
+.tour-dots{display:flex;gap:8px}
+.tour-dots button{width:32px;height:32px;border:0;background:transparent;padding:0;display:flex;align-items:center;justify-content:center}
+.tour-dots i{display:block;width:9px;height:9px;border-radius:99px;background:var(--line);transition:width .25s,background .25s}
+.tour-dots button[aria-current="true"] i{width:26px;background:var(--green)}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -209,6 +261,7 @@ footer .foot-close{margin-top:14px;color:#1e4630;font-weight:700;font-size:clamp
         <button type="button" data-menu="search">Search</button>
         <button type="button" data-menu="quiz">Take the quiz</button>
         <button type="button" data-menu="browse">Browse domains</button>
+        <button type="button" data-menu="guide" id="menu-guide">Guide — how to use</button>
         <button type="button" data-menu="path">My path</button>
         <button type="button" data-menu="saved">Saved resources</button>
         <button type="button" data-menu="opportunities">Opportunities</button>
@@ -220,6 +273,7 @@ footer .foot-close{margin-top:14px;color:#1e4630;font-weight:700;font-size:clamp
       </nav>
     </div>
     <div class="menu-note" id="menu-note" hidden></div>
+    <div id="hero-main">
     <p class="eyebrow">Tech Resources · Start here</p>
     <h1>Find your way into tech without <span class="hl">drowning in links</span>.</h1>
     <p class="lede">Free resources for every path in tech — programming, data, AI, design, product, community, career and more — organised so you never face the whole library at once. Search for a topic, pick an area below, or answer 8 quick questions and get a path that fits your stage, your device and your taste.</p>
@@ -232,6 +286,7 @@ footer .foot-close{margin-top:14px;color:#1e4630;font-weight:700;font-size:clamp
       <button class="btn" id="cta-browse" type="button">Browse all resources</button>
     </div>
     <div class="stats" id="stats"></div>
+    </div>
   </header>
 
   <div class="viewbar"><div class="viewbar-row">
@@ -243,32 +298,59 @@ footer .foot-close{margin-top:14px;color:#1e4630;font-weight:700;font-size:clamp
   </div></div>
 
   <main>
-    <!-- BROWSE -->
+    <!-- BROWSE: home -> area -> domain drill-down -->
     <div id="pane-browse">
-      <div class="clusters" id="clusters"></div>
-      <div class="domain-chips" id="domain-chips"></div>
-      <div class="results-head" id="results">
-        <h2 id="results-title">Start here</h2>
-        <p id="results-sub">A few good first doors into the library. Search above for anything specific, or pick an area to see its domains.</p>
-        <div class="related" id="related"></div>
-        <button class="btn" id="filter-toggle" type="button" aria-expanded="false">Filters</button>
-        <div class="filters-panel" id="filters-panel" hidden>
-          <div class="filters">
-            <div class="field"><label for="f-level">Level</label>
-              <select id="f-level"><option value="">All levels</option><option>Beginner</option><option>Intermediate</option><option>Pro</option></select></div>
-            <div class="field"><label for="f-cost">Cost</label>
-              <select id="f-cost"><option value="">Any cost</option><option value="free">Truly free only</option><option value="freemium">Free + paid (generous free tier)</option><option value="student">Free for students</option></select></div>
-            <div class="field"><label for="f-device">Device</label>
-              <select id="f-device"><option value="">Any device</option><option value="phone">Works on a phone</option><option value="laptop">Needs a laptop</option></select></div>
+      <section id="view-home">
+        <div class="areas-head" id="areas">
+          <h2>Pick an area</h2>
+          <p>Start broad, then narrow down: tap an area to see its domains, then tap a domain to see its resources.</p>
+        </div>
+        <div class="clusters" id="clusters"></div>
+        <div class="results-head" style="margin-top:34px">
+          <h2>Start here</h2>
+          <p>A few good first doors into the library, across every area.</p>
+        </div>
+        <p class="countline" id="home-count"></p>
+        <div id="home-body"></div>
+      </section>
+
+      <section id="view-cluster" hidden>
+        <nav class="crumbs" id="cluster-crumbs" aria-label="Breadcrumb"></nav>
+        <button class="back-btn" id="cluster-back" type="button">← All areas</button>
+        <div class="view-head">
+          <h2 id="cluster-title"></h2>
+          <p id="cluster-desc"></p>
+          <p class="meta" id="cluster-meta"></p>
+        </div>
+        <div class="domain-list" id="domain-list"></div>
+      </section>
+
+      <section id="view-results" hidden>
+        <nav class="crumbs" id="results-crumbs" aria-label="Breadcrumb"></nav>
+        <button class="back-btn" id="results-back" type="button">← Back</button>
+        <div class="results-head" id="results">
+          <h2 id="results-title">Start here</h2>
+          <p id="results-sub"></p>
+          <div class="related" id="related"></div>
+          <button class="btn" id="filter-toggle" type="button" aria-expanded="false">Filters</button>
+          <div class="filters-panel" id="filters-panel" hidden>
+            <div class="filters">
+              <div class="field"><label for="f-level">Level</label>
+                <select id="f-level"><option value="">All levels</option><option>Beginner</option><option>Intermediate</option><option>Pro</option></select></div>
+              <div class="field"><label for="f-cost">Cost</label>
+                <select id="f-cost"><option value="">Any cost</option><option value="free">Truly free only</option><option value="freemium">Free + paid (generous free tier)</option><option value="student">Free for students</option></select></div>
+              <div class="field"><label for="f-device">Device</label>
+                <select id="f-device"><option value="">Any device</option><option value="phone">Works on a phone</option><option value="laptop">Needs a laptop</option></select></div>
+            </div>
           </div>
         </div>
-      </div>
-      <p class="countline" id="countline" aria-live="polite"></p>
-      <div id="results-body"></div>
-      <div class="empty" id="empty" hidden>
-        <p>Nothing matches that combination yet.</p>
-        <button class="btn" id="clear-filters" type="button">Clear search and filters</button>
-      </div>
+        <p class="countline" id="countline" aria-live="polite"></p>
+        <div id="results-body"></div>
+        <div class="empty" id="empty" hidden>
+          <p>Nothing matches that combination yet.</p>
+          <button class="btn" id="clear-filters" type="button">Clear search and filters</button>
+        </div>
+      </section>
     </div>
 
     <!-- PATH / QUIZ / PROFILE -->
@@ -278,10 +360,21 @@ footer .foot-close{margin-top:14px;color:#1e4630;font-weight:700;font-size:clamp
         <h2>Find your starting point</h2>
         <p class="qsub">8 questions about your stage, your device, your time and what you enjoy — code, data, design, product, community or something else. You get a recommended track, a first-week plan, and an ordered list of resources to work through. No account needed.</p>
         <button class="btn primary" id="start-quiz" type="button">Start the quiz</button>
-        <div id="saved-preview"></div>
+        <div><button class="btn saved-link" id="saved-link" type="button">Saved resources</button></div>
       </div>
       <div id="quiz-box" class="quiz" hidden></div>
       <div id="profile-box" hidden></div>
+    </div>
+
+    <!-- SAVED -->
+    <div id="pane-saved" hidden>
+      <nav class="crumbs" aria-label="Breadcrumb"><button type="button" data-crumb-home>Home</button><span aria-hidden="true">/</span><span class="here">Saved</span></nav>
+      <button class="back-btn" id="saved-back" type="button">← All areas</button>
+      <div class="view-head">
+        <h2>Saved resources</h2>
+        <p id="saved-sub">Kept in this tab. Copy or download your path from My path to keep them after you close the page.</p>
+      </div>
+      <div id="saved-body" style="margin-top:18px"></div>
     </div>
   </main>
 
@@ -290,6 +383,41 @@ footer .foot-close{margin-top:14px;color:#1e4630;font-weight:700;font-size:clamp
     <p>From the Office of the Software Directors · NACOS KWASU Chapter</p>
     <p class="foot-close">One NACOS, Nobody Dies</p>
   </footer>
+</div>
+<div class="tour-overlay" id="tour" hidden>
+  <div class="tour-card" role="dialog" aria-modal="true" aria-labelledby="tour-title-1">
+    <div class="tour-top">
+      <p class="eyebrow">Quick guide</p>
+      <button class="tour-close" id="tour-close" type="button" aria-label="Close guide">✕</button>
+    </div>
+    <div class="tour-viewport" id="tour-viewport">
+      <div class="tour-track" id="tour-track">
+        <section class="tour-slide" aria-label="Card 1 of 2: what Tech Resources is">
+          <h2 id="tour-title-1">Free resources for every path in tech</h2>
+          <p><b>Tech Resources</b> gathers free learning resources for programming, data, AI, design, product, community, career and opportunities — organised so you never face the whole library at once.</p>
+          <div class="tour-stats" id="tour-stats"></div>
+          <p>Anything with paid options is tagged <b>Free + paid</b>, and the ★ picks in each domain are the best first step. From the Office of the Software Directors, NACOS KWASU Chapter.</p>
+        </section>
+        <section class="tour-slide" aria-label="Card 2 of 2: how to use it">
+          <h2>Three ways in</h2>
+          <ol class="tour-steps">
+            <li><span class="no">1</span><p><b>Search</b> for a topic or resource — try “SQL”, “design” or “hackathons”.</p></li>
+            <li><span class="no">2</span><p><b>Take the quiz</b> — 8 questions about your stage, device and taste, and you get a path that fits you.</p></li>
+            <li><span class="no">3</span><p><b>Browse</b> — pick an area like Build, then a domain like Frontend, then work through its resources by level.</p></li>
+          </ol>
+          <p>Tap <b>Save</b> on anything you want to return to, and <b>Mark done</b> as you finish. You can replay this guide anytime from the menu.</p>
+        </section>
+      </div>
+    </div>
+    <div class="tour-foot">
+      <button class="tour-skip" id="tour-skip" type="button">Skip</button>
+      <div class="tour-dots" id="tour-dots">
+        <button type="button" data-tour-dot="0" aria-label="Go to card 1" aria-current="true"><i></i></button>
+        <button type="button" data-tour-dot="1" aria-label="Go to card 2" aria-current="false"><i></i></button>
+      </div>
+      <button class="btn primary" id="tour-next" type="button">Next →</button>
+    </div>
+  </div>
 </div>
 <button id="to-top" type="button" aria-label="Back to top" hidden>↑ Back to top</button>
 <script>
@@ -683,7 +811,8 @@ var RELATED={"Frontend":["UI/UX","Backend","Mobile"],"Backend":["Frontend","DevO
 var START_HERE={"Dive Into Systems":1,"VisuAlgo":1,"explainshell":1,"Excalidraw":1,"Semantic Scholar":1,"GitHub Student Developer Pack":1,"The Missing Semester":1,"Vidya":1};
 function isStart(x){return x.tags.indexOf("start-here")>-1||!!START_HERE[x.name];}
 var items=R.map(function(r,i){return{id:i,name:r[0],url:r[1],domain:r[2],level:r[3],device:r[4],cost:r[5],costGroup:r[6],format:r[7],desc:r[8],tags:r[9]||[],extra:r[10]==="extra"};});
-var state={tab:null,cluster:null,query:"",expanded:{},showCount:24,saved:{},done:{},answers:{},profile:null};
+var DOMAIN_DESC={"Frontend":"Websites and interfaces people see and tap.","Backend":"Servers, APIs and databases behind apps.","Mobile":"Android and iOS apps people carry.","Game Dev":"Games, engines and interactive worlds.","QA & Testing":"Finding bugs before users do.","Blockchain":"Smart contracts and decentralised apps.","Tools":"Editors, terminals and developer tools.","Data Analysis":"Spreadsheets, SQL and dashboards that answer questions.","Data Science":"Statistics and machine learning from data.","AI":"Models, maths and how intelligence is built.","AI Agents":"Assistants that use tools and take actions.","Research":"Papers, literature and finding what is already known.","Systems":"Operating systems, networks and low-level computing.","DSA":"Data structures, algorithms and interview practice.","Security":"Hacking, defence and how systems break.","DevOps & Cloud":"Deploying and running software reliably.","Embedded & IoT":"Code on devices, sensors and hardware.","Foundations":"Core computer science from first principles.","Lectures":"University courses and lecture series.","UI/UX":"Designing interfaces people understand instantly.","Design & Demo":"Visual design, demos and presenting your work.","Product":"Deciding what to build, and why.","Tech Writing":"Documentation and clear technical writing.","Career":"CVs, interviews, jobs and negotiation.","Community":"People, events and building in public.","Open Source":"Contributing to real projects, in the open.","Student Perks":"Free tools and credits with a student email.","Opportunities":"Programmes, fellowships and things to apply for.","Hackathons":"Competitions to build something fast, together.","More picks":"Extra hand-picked resources across areas."};
+var state={view:"home",tab:null,cluster:null,query:"",expanded:{},showCount:24,saved:{},done:{},answers:{},profile:null,heroHidden:false};
 function $(id){return document.getElementById(id);}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function host(u){try{return new URL(u).hostname.replace(/^www\./,"");}catch(e){return u;}}
@@ -695,17 +824,134 @@ function host(u){try{return new URL(u).hostname.replace(/^www\./,"");}catch(e){r
   $("stats").innerHTML="<span><b>"+items.length+"</b> resources</span><span><b>"+(Object.keys(domains).length+1)+"</b> domains</span><span><b>"+free+"</b> truly free</span><span>tagged where paid options exist</span>";
 })();
 
-/* view switching */
+/* ---------- drill-down navigation ----------
+   Home (areas) -> Cluster (its domains) -> Domain (its resources).
+   Each step replaces the screen and starts at the top, so a tap always
+   lands you looking at the thing you tapped. Search, My path and Saved
+   are their own views the same way. */
 function scrollToEl(el){if(el)el.scrollIntoView({behavior:"smooth",block:"start"});}
-function showView(v){
-  $("pane-browse").hidden=v!=="browse"; $("pane-path").hidden=v!=="path";
-  $("view-browse").setAttribute("aria-selected",v==="browse");
-  $("view-path").setAttribute("aria-selected",v==="path");
+function goTop(){window.scrollTo({top:0,behavior:"instant"});}
+function slug(t){return t.toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");}
+function clusterIndexOf(d){for(var i=0;i<CLUSTERS.length;i++)if(CLUSTERS[i].domains.indexOf(d)>-1)return i;return null;}
+function pushRoute(hash,replace){
+  try{
+    if(location.hash===hash)return;
+    if(replace)history.replaceState(null,"",hash);else history.pushState(null,"",hash);
+  }catch(e){}
 }
-$("view-browse").onclick=function(){showView("browse");scrollToEl($("clusters"));};
-$("view-path").onclick=function(){showView("path");renderSavedPreview();scrollToEl($("pane-path"));};
-$("cta-browse").onclick=function(){showView("browse");scrollToEl($("clusters"));};
-$("cta-quiz").onclick=function(){showView("path");startQuiz();};
+function applyView(){
+  var v=state.view;
+  $("hero-main").hidden=state.heroHidden;
+  $("pane-browse").hidden=!(v==="home"||v==="cluster"||v==="domain"||v==="search");
+  $("pane-path").hidden=v!=="path";
+  $("pane-saved").hidden=v!=="saved";
+  $("view-home").hidden=v!=="home";
+  $("view-cluster").hidden=v!=="cluster";
+  $("view-results").hidden=!(v==="domain"||v==="search");
+  $("view-browse").setAttribute("aria-selected",v!=="path"&&v!=="saved");
+  $("view-path").setAttribute("aria-selected",v==="path"||v==="saved");
+}
+function clearFilters(){["f-level","f-cost","f-device"].forEach(function(id){$(id).value="";});}
+function clearQuery(){state.query="";$("hero-q").value="";$("sticky-q").value="";}
+function crumbHTML(parts){
+  return parts.map(function(part,i){
+    if(i===parts.length-1)return '<span class="here">'+esc(part.label)+"</span>";
+    return '<button type="button" data-crumb="'+part.go+'">'+esc(part.label)+"</button>";
+  }).join('<span aria-hidden="true">/</span>');
+}
+function bindCrumbs(root){
+  Array.prototype.forEach.call(root.querySelectorAll("[data-crumb]"),function(b){
+    b.onclick=function(){
+      var go=b.getAttribute("data-crumb");
+      if(go==="home")goHome({scroll:"top"});
+      else if(go==="cluster"&&state.cluster!==null)openCluster(state.cluster);
+    };});
+}
+function goHome(opts){
+  opts=opts||{};
+  var prevView=state.view;
+  state.view="home";state.tab=null;state.cluster=null;state.expanded={};state.showCount=24;
+  clearQuery();clearFilters();
+  state.heroHidden=!!opts.keepHeroHidden;
+  applyView();renderClusters();renderGrid();
+  if(!opts.noRoute)pushRoute("#/",opts.replace);
+  if(opts.scroll==="areas"){
+    if(prevView==="home")scrollToEl($("areas"));
+    else $("areas").scrollIntoView({behavior:"instant",block:"start"});
+  }
+  else if(opts.scroll!=="none")goTop();
+}
+function openCluster(i,opts){
+  opts=opts||{};
+  state.view="cluster";state.cluster=i;state.tab=null;state.expanded={};state.showCount=24;
+  clearQuery();clearFilters();state.heroHidden=true;
+  applyView();renderDomainList();
+  if(!opts.noRoute)pushRoute("#/area/"+slug(CLUSTERS[i].name),opts.replace);
+  goTop();
+}
+function openDomain(d,opts){
+  opts=opts||{};
+  var ci=clusterIndexOf(d);if(ci!==null)state.cluster=ci;
+  state.view="domain";state.tab=d;state.expanded={};state.showCount=24;
+  clearQuery();clearFilters();state.heroHidden=true;
+  applyView();renderGrid();
+  if(!opts.noRoute)pushRoute("#/domain/"+slug(d),opts.replace);
+  goTop();
+}
+function goSearch(q,opts){
+  opts=opts||{};
+  state.view="search";state.tab=null;state.query=q;state.expanded={};state.showCount=24;
+  $("hero-q").value=q;$("sticky-q").value=q;
+  clearFilters();state.heroHidden=true;
+  applyView();renderGrid();
+  if(!opts.noRoute)pushRoute("#/search/"+encodeURIComponent(q),opts.replace);
+  if(!opts.noScroll)goTop();
+}
+function showPath(opts){
+  opts=opts||{};
+  state.view="path";state.heroHidden=true;
+  applyView();renderSavedPreview();
+  if(!opts.noRoute)pushRoute("#/path",opts.replace);
+  if(!opts.noScroll)goTop();
+}
+function showSaved(opts){
+  opts=opts||{};
+  state.view="saved";state.heroHidden=true;
+  applyView();renderSavedPreview();
+  if(!opts.noRoute)pushRoute("#/saved",opts.replace);
+  goTop();
+}
+$("view-browse").onclick=function(){goHome({scroll:"areas"});};
+$("view-path").onclick=function(){showPath();};
+$("cta-browse").onclick=function(){goHome({scroll:"areas"});};
+$("cta-quiz").onclick=function(){startQuiz();};
+$("cluster-back").onclick=function(){goHome({scroll:"areas"});};
+$("saved-back").onclick=function(){goHome({scroll:"areas"});};
+$("saved-link").onclick=function(){showSaved();};
+Array.prototype.forEach.call(document.querySelectorAll("[data-crumb-home]"),function(b){
+  b.onclick=function(){goHome({scroll:"top"});};});
+$("results-back").onclick=function(){
+  if(state.view==="domain"&&state.cluster!==null)openCluster(state.cluster);
+  else goHome({scroll:"areas"});
+};
+function routeFromHash(){
+  var h=(location.hash||"").replace(/^#\/?/,"");
+  var parts=h.split("/").filter(Boolean);
+  if(!parts.length){goHome({scroll:"top",noRoute:true});return;}
+  if(parts[0]==="area"&&parts[1]){
+    for(var i=0;i<CLUSTERS.length;i++)if(slug(CLUSTERS[i].name)===parts[1]){openCluster(i,{noRoute:true});return;}
+  }
+  if(parts[0]==="domain"&&parts[1]){
+    var found=null;
+    CLUSTERS.forEach(function(c){c.domains.forEach(function(d){if(slug(d)===parts[1])found=d;});});
+    if(found){openDomain(found,{noRoute:true});return;}
+  }
+  if(parts[0]==="search"&&parts[1]){goSearch(decodeURIComponent(parts.slice(1).join("/")),{noRoute:true});return;}
+  if(parts[0]==="path"){showPath({noRoute:true});return;}
+  if(parts[0]==="saved"){showSaved({noRoute:true});return;}
+  goHome({scroll:"top",noRoute:true});
+}
+window.addEventListener("popstate",routeFromHash);
 
 /* cards */
 function cardHTML(x,step){
@@ -740,34 +986,42 @@ function domainCount(d){
   if(d==="More picks")return items.filter(function(x){return x.extra;}).length;
   return items.filter(function(x){return x.domain===d;}).length;
 }
+function domainItems(d){
+  if(d==="More picks")return items.filter(function(x){return x.extra;});
+  return items.filter(function(x){return x.domain===d;});
+}
+function levelSpread(list){
+  return ["Beginner","Intermediate","Pro"].map(function(lv){
+    var n=list.filter(function(x){return x.level===lv;}).length;
+    return n?n+" "+lv:"";
+  }).filter(Boolean).join(" · ");
+}
 function renderClusters(){
   $("clusters").innerHTML=CLUSTERS.map(function(c,i){
     var n=c.domains.reduce(function(a,d){return a+(d==="More picks"?0:domainCount(d));},0);
-    return '<button type="button" class="cluster" data-cluster="'+i+'" aria-expanded="'+(state.cluster===i)+'"><h3>'+esc(c.name)+'</h3><p>'+esc(c.desc)+'</p><span class="n">'+c.domains.length+' domains · '+n+' resources</span></button>';
+    return '<button type="button" class="cluster" data-cluster="'+i+'" aria-label="Open '+esc(c.name)+': '+c.domains.length+' domains, '+n+' resources"><h3>'+esc(c.name)+'</h3><p>'+esc(c.desc)+'</p><span class="cluster-foot"><span class="n">'+c.domains.length+' domains · '+n+' resources</span><span class="go">View domains ›</span></span></button>';
   }).join("");
   Array.prototype.forEach.call($("clusters").querySelectorAll("[data-cluster]"),function(b){
-    b.onclick=function(){
-      var i=+b.getAttribute("data-cluster");
-      state.cluster=state.cluster===i?null:i;
-      renderClusters();renderDomainChips();
-      if(state.cluster!==null)scrollToEl($("domain-chips"));
-    };});
+    b.onclick=function(){openCluster(+b.getAttribute("data-cluster"));};});
 }
-function renderDomainChips(){
-  var box=$("domain-chips");
-  if(state.cluster===null){box.innerHTML="";return;}
-  var c=CLUSTERS[state.cluster];
-  box.innerHTML=c.domains.map(function(d){
-    return '<button type="button" class="tab" data-domain="'+esc(d)+'" aria-selected="'+(state.tab===d)+'">'+esc(d)+'<span class="n">'+domainCount(d)+"</span></button>";
+function renderDomainList(){
+  var c=CLUSTERS[state.cluster];if(!c)return;
+  var total=c.domains.reduce(function(a,d){return a+(d==="More picks"?0:domainCount(d));},0);
+  $("cluster-crumbs").innerHTML=crumbHTML([{label:"Home",go:"home"},{label:c.name}]);
+  bindCrumbs($("cluster-crumbs"));
+  $("cluster-title").textContent=c.name;
+  $("cluster-desc").textContent=c.desc+" Tap a domain to see its resources.";
+  $("cluster-meta").textContent=c.domains.length+" domains · "+total+" resources";
+  $("domain-list").innerHTML=c.domains.map(function(d){
+    var list=domainItems(d);
+    var free=list.filter(function(x){return x.costGroup==="free";}).length;
+    return '<button type="button" class="domain-row" data-domain="'+esc(d)+'" aria-label="Open '+esc(d)+': '+list.length+' resources">'
+      +'<span class="main"><h3>'+esc(d)+"</h3><p>"+esc(DOMAIN_DESC[d]||"")+"</p>"
+      +'<span class="meta">'+list.length+" resources · "+free+" truly free<br>"+esc(levelSpread(list))+"</span></span>"
+      +'<span class="chev" aria-hidden="true">›</span></button>';
   }).join("");
-  Array.prototype.forEach.call(box.querySelectorAll("[data-domain]"),function(b){
+  Array.prototype.forEach.call($("domain-list").querySelectorAll("[data-domain]"),function(b){
     b.onclick=function(){openDomain(b.getAttribute("data-domain"));};});
-}
-function openDomain(d){
-  state.tab=d;state.query="";$("hero-q").value="";$("sticky-q").value="";
-  state.expanded={};state.showCount=24;
-  renderDomainChips();renderGrid();
-  scrollToEl($("results"));
 }
 function filtersActive(){return !!($("f-level").value||$("f-cost").value||$("f-device").value);}
 function filtered(){
@@ -795,30 +1049,35 @@ function levelSection(title,list){
 }
 function renderGrid(){
   var q=state.query.trim();
+  if(state.view==="home"){
+    var picks=["Cisco Data Analytics Essentials","MDN Learn Web Development","Harvard CS50x","Hugging Face AI Agents Course","picoCTF","Godot: Step by Step","Forage Virtual Job Simulations","DevCareer","Elements of AI"];
+    var chosen=picks.map(function(n){return items.filter(function(x){return x.name===n;})[0];}).filter(Boolean);
+    $("home-count").textContent=items.length+" resources in the library · "+items.filter(function(x){return x.costGroup==="free";}).length+" truly free";
+    $("home-body").innerHTML='<div class="grid">'+chosen.map(function(x){return cardHTML(x);}).join("")+"</div>";
+    bindCardButtons($("home-body"));
+    return;
+  }
+  if(state.view!=="domain"&&state.view!=="search")return;
   var title,sub;
-  if(q){title="Results for “"+q+"”";sub="Matching resources across the whole library.";}
-  else if(state.tab){title=state.tab;sub="Start with the ★ picks, then work down the levels. Everything here is free to learn or use; paid options are tagged.";}
-  else{title="Start here";sub="A few good first doors into the library. Search above for anything specific, or pick an area to see its domains.";}
+  if(state.view==="search"){title="Results for “"+q+"”";sub="Matching resources across the whole library. Tap a result to open it, or refine the search above.";}
+  else{title=state.tab;sub=(DOMAIN_DESC[state.tab]?DOMAIN_DESC[state.tab]+" ":"")+"Start with the ★ picks, then work down the levels. Everything here is free to learn or use; paid options are tagged.";}
   $("results-title").textContent=title;
   $("results-sub").textContent=sub;
+  if(state.view==="domain"&&state.cluster!==null){
+    $("results-crumbs").innerHTML=crumbHTML([{label:"Home",go:"home"},{label:CLUSTERS[state.cluster].name,go:"cluster"},{label:state.tab}]);
+    $("results-back").textContent="← Back to "+CLUSTERS[state.cluster].name;
+  }else{
+    $("results-crumbs").innerHTML=crumbHTML([{label:"Home",go:"home"},{label:"Search"}]);
+    $("results-back").textContent="← All areas";
+  }
+  bindCrumbs($("results-crumbs"));
   var rel=(state.tab&&RELATED[state.tab])||[];
   $("related").innerHTML=rel.length?'<span>Connects to</span>'+rel.map(function(d){
     return '<button type="button" class="tab" data-related="'+esc(d)+'">'+esc(d)+'<span class="n">'+domainCount(d)+"</span></button>";}).join(""):"";
   Array.prototype.forEach.call($("related").querySelectorAll("[data-related]"),function(b){
-    b.onclick=function(){
-      var d=b.getAttribute("data-related");
-      CLUSTERS.forEach(function(c,i){if(c.domains.indexOf(d)>-1)state.cluster=i;});
-      renderClusters();openDomain(d);
-    };});
+    b.onclick=function(){openDomain(b.getAttribute("data-related"));};});
   var body=$("results-body"), list;
-  if(!q&&!state.tab&&!filtersActive()){
-    list=items.filter(isStart);
-    var picks=["Cisco Data Analytics Essentials","MDN Learn Web Development","Harvard CS50x","Hugging Face AI Agents Course","picoCTF","Godot: Step by Step","Forage Virtual Job Simulations","DevCareer","Elements of AI"];
-    var chosen=picks.map(function(n){return items.filter(function(x){return x.name===n;})[0];}).filter(Boolean);
-    $("countline").textContent=items.length+" resources in the library · "+items.filter(function(x){return x.costGroup==="free";}).length+" truly free";
-    body.innerHTML='<div class="grid">'+chosen.map(function(x){return cardHTML(x);}).join("")+"</div>";
-    $("empty").hidden=true;
-  }else if(!q&&state.tab&&!filtersActive()){
+  if(state.view==="domain"&&!filtersActive()){
     list=filtered();
     var freeN=list.filter(function(x){return x.costGroup==="free";}).length;
     $("countline").textContent=list.length+" resources · "+freeN+" truly free"+(list.length-freeN?" · "+(list.length-freeN)+" tagged Free + paid / students":"");
@@ -852,16 +1111,34 @@ $("filter-toggle").onclick=function(){
   $("filter-toggle").textContent=open?"Hide filters":"Filters";
 };
 $("clear-filters").onclick=function(){
-  $("f-level").value="";$("f-cost").value="";$("f-device").value="";
-  state.query="";$("hero-q").value="";$("sticky-q").value="";state.showCount=24;renderGrid();
+  clearFilters();state.showCount=24;
+  if(state.view==="domain"){renderGrid();}
+  else goHome({scroll:"areas"});
 };
 /* search */
 function setQuery(v,source){
-  state.query=v;state.showCount=24;
+  state.showCount=24;
   if(source!=="hero")$("hero-q").value=v;
   if(source!=="sticky")$("sticky-q").value=v;
-  if(v.trim()){showView("browse");}
-  renderGrid();
+  if(!v.trim()){
+    if(state.view==="search"){
+      if(source==="hero")goHome({scroll:"none",replace:true});
+      else goHome({scroll:"none",replace:true,keepHeroHidden:state.heroHidden});
+    }
+    return;
+  }
+  state.query=v;
+  if(source==="hero"){
+    /* Preview results under the hero while typing (hiding the hero would
+       close the keyboard); Enter or a suggestion commits to the search view. */
+    state.view="search";state.tab=null;state.heroHidden=false;
+    applyView();renderGrid();
+  }else if(state.view!=="search"||!state.heroHidden){
+    goSearch(v);
+    var el=$("sticky-q");if(document.activeElement!==el)el.focus();
+  }else{
+    renderGrid();pushRoute("#/search/"+encodeURIComponent(v),true);
+  }
 }
 function suggestions(v){
   var box=$("suggest"),q=v.trim().toLowerCase();
@@ -872,18 +1149,18 @@ function suggestions(v){
     +res.map(function(x){return '<button type="button" data-sug-name="'+esc(x.name)+'"><span>'+esc(x.name)+'</span><span class="kind">'+esc(x.domain)+"</span></button>";}).join("");
   box.innerHTML=html;box.hidden=!html;
   Array.prototype.forEach.call(box.querySelectorAll("[data-sug-domain]"),function(b){
-    b.onclick=function(){box.hidden=true;var d=b.getAttribute("data-sug-domain");
-      CLUSTERS.forEach(function(c,i){if(c.domains.indexOf(d)>-1)state.cluster=i;});
-      renderClusters();openDomain(d);};});
+    b.onclick=function(){box.hidden=true;openDomain(b.getAttribute("data-sug-domain"));};});
   Array.prototype.forEach.call(box.querySelectorAll("[data-sug-name]"),function(b){
-    b.onclick=function(){box.hidden=true;setQuery(b.getAttribute("data-sug-name"),"hero");scrollToEl($("results"));};});
+    b.onclick=function(){box.hidden=true;goSearch(b.getAttribute("data-sug-name"));};});
 }
 $("hero-q").addEventListener("input",function(){setQuery(this.value,"hero");suggestions(this.value);});
-$("hero-q").addEventListener("keydown",function(e){if(e.key==="Enter"){$("suggest").hidden=true;scrollToEl($("results"));}});
+$("hero-q").addEventListener("keydown",function(e){
+  if(e.key==="Enter"&&this.value.trim()){$("suggest").hidden=true;goSearch(this.value.trim());}});
 $("hero-q").addEventListener("blur",function(){setTimeout(function(){$("suggest").hidden=true;},180);});
 $("sticky-q").addEventListener("input",function(){setQuery(this.value,"sticky");});
-$("sticky-q").addEventListener("keydown",function(e){if(e.key==="Enter")scrollToEl($("results"));});
-renderClusters();renderDomainChips();renderGrid();
+$("sticky-q").addEventListener("keydown",function(e){
+  if(e.key==="Enter"&&this.value.trim())goSearch(this.value.trim());});
+renderClusters();renderGrid();
 
 
 /* ---------- quiz ---------- */
@@ -909,8 +1186,9 @@ var qIndex=0;
 function startQuiz(){
   qIndex=0;state.answers={};
   $("path-start").hidden=true;$("profile-box").hidden=true;$("quiz-box").hidden=false;
+  showPath({noScroll:true});
   renderQuestion();
-  scrollToEl($("quiz-box"));
+  goTop();
 }
 $("start-quiz").onclick=startQuiz;
 function renderQuestion(){
@@ -931,7 +1209,7 @@ function renderQuestion(){
       else finishQuiz();
     };});
   $("q-back").onclick=function(){if(qIndex>0){qIndex--;renderQuestion();}};
-  $("q-skip").onclick=function(){$("quiz-box").hidden=true;$("path-start").hidden=false;showView("browse");scrollToEl($("clusters"));};
+  $("q-skip").onclick=function(){$("quiz-box").hidden=true;$("path-start").hidden=false;goHome({scroll:"areas"});};
 }
 
 /* ---------- scoring ---------- */
@@ -1027,16 +1305,24 @@ function finishQuiz(){
   var ranked=scoreTracks(state.answers);
   state.profile={track:ranked[0],runner:ranked[1],answers:Object.assign({},state.answers)};
   $("quiz-box").hidden=true;$("profile-box").hidden=false;
+  showPath({noScroll:true});
   renderProfile();
-  scrollToEl($("profile-box"));
+  goTop();
 }
 function renderSavedPreview(){
   var saved=items.filter(function(x){return state.saved[x.id];});
-  var box=$("saved-preview");
+  var link=$("saved-link");
+  if(link)link.textContent=saved.length?"Saved resources ("+saved.length+") ›":"Saved resources ›";
+  var box=$("saved-body");
   if(!box)return;
-  box.innerHTML=saved.length?'<section class="block"><h3>Saved resources ('+saved.length+')</h3><p>These are kept in this tab. Take the quiz to fold them into a full path.</p><div class="pathlist">'+saved.map(function(x){return cardHTML(x);}).join("")+"</div></section>"
-    :'<section class="block"><h3>Saved resources</h3><p>Nothing saved yet. Tap “Save” on any resource and it will wait for you here, in this tab.</p></section>';
+  box.innerHTML=saved.length
+    ? '<p class="countline">'+saved.length+" saved in this tab</p>"
+      +'<div class="grid">'+saved.map(function(x){return cardHTML(x);}).join("")+"</div>"
+    : '<div class="empty"><p>Nothing saved yet. Tap “Save” on any resource and it will wait for you here, in this tab.</p>'
+      +'<button type="button" class="btn" id="saved-browse">Browse areas</button></div>';
   bindCardButtons(box);
+  var bb=$("saved-browse");
+  if(bb)bb.onclick=function(){goHome({scroll:"areas"});};
 }
 function renderProfile(){
   var p=state.profile;if(!p)return;
@@ -1069,7 +1355,7 @@ function renderProfile(){
     +"</div>"
     +'<p class="note" id="path-note">Your path, saves and progress live in this tab — copy or download it to keep it after you close the page.</p>';
   bindCardButtons($("profile-box"));
-  $("switch-track").onclick=function(){var old=p.track;p.track=p.runner;p.runner=old;renderProfile();scrollToEl($("profile-box"));};
+  $("switch-track").onclick=function(){var old=p.track;p.track=p.runner;p.runner=old;renderProfile();goTop();};
   $("retake").onclick=startQuiz;
   $("copy-path").onclick=function(){
     var text=pathText(p,path,days);
@@ -1116,12 +1402,9 @@ function pathText(p,path,days){
     note.innerHTML="<h3>"+esc(title)+"</h3><p>"+esc(body)+'</p><button type="button" class="btn" id="note-close">Close</button>';
     note.hidden=false;
     $("note-close").onclick=function(){note.hidden=true;};
-    scrollToEl(note);
+    note.scrollIntoView({behavior:"instant",block:"start"});
   }
-  function goDomain(d){
-    CLUSTERS.forEach(function(c,i){if(c.domains.indexOf(d)>-1)state.cluster=i;});
-    showView("browse");renderClusters();openDomain(d);
-  }
+  function goDomain(d){openDomain(d);}
   function showTeam(forSuggest){
     var slots="";
     for(var i=0;i<4;i++)slots+='<div class="team-slot"><span><b>Name to be added</b>Role to be added</span><span>WhatsApp to be added</span></div>';
@@ -1131,19 +1414,27 @@ function pathText(p,path,days){
       +slots+'<p style="margin-top:12px"><button type="button" class="btn" id="note-close">Close</button></p>';
     note.hidden=false;
     $("note-close").onclick=function(){note.hidden=true;};
-    scrollToEl(note);
+    note.scrollIntoView({behavior:"instant",block:"start"});
   }
   Array.prototype.forEach.call(panel.querySelectorAll("[data-menu]"),function(b){
-    b.onclick=function(){
+    b.onclick=function(e){
       var k=b.getAttribute("data-menu");
       if(k!=="theme"){close();note.hidden=true;}
-      if(k==="search"){showView("browse");scrollToEl($("hero-q"));setTimeout(function(){$("hero-q").focus();},450);}
-      else if(k==="quiz"){showView("path");startQuiz();}
-      else if(k==="browse"){showView("browse");scrollToEl($("clusters"));}
-      else if(k==="path"){showView("path");renderSavedPreview();scrollToEl($("pane-path"));}
+      if(k==="search"){goHome({scroll:"top"});setTimeout(function(){$("hero-q").focus();},60);}
+      else if(k==="quiz"){startQuiz();}
+      else if(k==="browse"){goHome({scroll:"areas"});}
+      else if(k==="guide"){
+        /* Replay unconditionally: the saved first-visit flag only gates
+           the automatic opening on load, never this menu item. Stop the
+           tap propagating so nothing downstream can dismiss the tour
+           it just opened. */
+        if(e)e.stopPropagation();
+        openTour();
+      }
+      else if(k==="path"){showPath();}
       else if(k==="opportunities")goDomain("Opportunities");
       else if(k==="community")goDomain("Community");
-      else if(k==="saved"){showView("path");renderSavedPreview();scrollToEl($("saved-preview"));}
+      else if(k==="saved"){showSaved();}
       else if(k==="about")showNote("About Tech Resources","Tech Resources, from the Office of the Software Directors, NACOS KWASU Chapter — a directory for every path in tech: programming, data, AI, design, product, community, career and opportunities. Search for a topic, pick an area, or take the 8-question quiz for a personal path. Resources are free to learn or use; anything with paid options is tagged “Free + paid”. Start with the ★ picks in any domain.");
       else if(k==="team"||k==="suggest")showTeam(k==="suggest");
       else if(k==="theme"){
@@ -1154,7 +1445,106 @@ function pathText(p,path,days){
       }
     };});
 })();
+/* ---------- first-visit guide (swipeable, replayable from the menu) ---------- */
+var tourSeenMemory=false;
+function tourSeen(){
+  if(tourSeenMemory)return true;
+  try{return window.localStorage.getItem("tech-resources-guide-seen")==="1";}catch(e){return false;}
+}
+function markTourSeen(){
+  tourSeenMemory=true;
+  try{window.localStorage.setItem("tech-resources-guide-seen","1");}catch(e){}
+}
+var tourIndex=0,tourReturnFocus=null,tourOpenedAt=0;
+function renderTour(){
+  $("tour-track").style.transform="translateX("+(-tourIndex*100)+"%)";
+  Array.prototype.forEach.call($("tour-dots").querySelectorAll("[data-tour-dot]"),function(d,i){
+    d.setAttribute("aria-current",i===tourIndex);});
+  Array.prototype.forEach.call(document.querySelectorAll(".tour-slide"),function(sl,i){
+    sl.setAttribute("aria-hidden",i!==tourIndex);});
+  $("tour-next").textContent=tourIndex===0?"Next →":"Done";
+  $("tour-skip").textContent=tourIndex===0?"Skip":"Back";
+}
+function openTour(){
+  /* Always from the first card, whether this is the first visit or a
+     replay from the menu after the guide was already dismissed.
+     Show the overlay first so nothing below can leave it hidden. */
+  tourIndex=0;
+  tourOpenedAt=Date.now();
+  tourReturnFocus=document.activeElement;
+  $("tour-track").style.transition="";
+  $("tour").hidden=false;
+  document.body.style.overflow="hidden";
+  renderTour();
+  var free=items.filter(function(x){return x.costGroup==="free";}).length;
+  var domains={};items.forEach(function(x){domains[x.domain]=1;});
+  $("tour-stats").innerHTML="<span><b>"+items.length+"</b> resources</span><span><b>"+(Object.keys(domains).length+1)+"</b> domains</span><span><b>"+free+"</b> truly free</span>";
+  $("tour-next").focus();
+}
+function closeTour(){
+  markTourSeen();
+  $("tour").hidden=true;
+  document.body.style.overflow="";
+  if(tourReturnFocus&&tourReturnFocus.focus)tourReturnFocus.focus();
+}
+$("tour-next").onclick=function(){if(tourIndex===0){tourIndex=1;renderTour();}else closeTour();};
+$("tour-skip").onclick=function(){if(tourIndex===1){tourIndex=0;renderTour();}else closeTour();};
+$("tour-close").onclick=closeTour;
+Array.prototype.forEach.call($("tour-dots").querySelectorAll("[data-tour-dot]"),function(d){
+  d.onclick=function(){tourIndex=+d.getAttribute("data-tour-dot");renderTour();};});
+$("tour").addEventListener("click",function(e){
+  /* Ignore a backdrop click in the first moments after opening: the
+     tap that chose "Guide — how to use" in the menu can land again on
+     the overlay that just appeared under the finger, which would
+     close the replay before it is ever seen. */
+  if(Date.now()-tourOpenedAt<450)return;
+  if(e.target===$("tour"))closeTour();
+});
+document.addEventListener("keydown",function(e){
+  if($("tour").hidden)return;
+  if(e.key==="Escape")closeTour();
+  else if(e.key==="ArrowRight"&&tourIndex===0){tourIndex=1;renderTour();}
+  else if(e.key==="ArrowLeft"&&tourIndex===1){tourIndex=0;renderTour();}
+  else if(e.key==="Tab"){
+    var focusables=Array.prototype.slice.call($("tour").querySelectorAll("button"));
+    var first=focusables[0],last=focusables[focusables.length-1];
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+    else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+  }
+});
+(function(){
+  var vp=$("tour-viewport"),track=$("tour-track"),startX=null,startY=null,dx=0,dragging=false;
+  vp.addEventListener("pointerdown",function(e){
+    startX=e.clientX;startY=e.clientY;dx=0;dragging=true;
+    track.style.transition="none";
+    Array.prototype.forEach.call(document.querySelectorAll(".tour-slide"),function(sl){
+      sl.removeAttribute("aria-hidden");});
+  });
+  vp.addEventListener("pointermove",function(e){
+    if(!dragging||startX===null)return;
+    dx=e.clientX-startX;
+    if(Math.abs(e.clientY-startY)>Math.abs(dx)&&Math.abs(dx)<10)return;
+    var base=-tourIndex*vp.clientWidth;
+    var offset=base+dx;
+    var min=-vp.clientWidth,max=0;
+    if(offset>max)offset=max+(offset-max)/3;
+    if(offset<min)offset=min+(offset-min)/3;
+    track.style.transform="translateX("+offset+"px)";
+  });
+  function endDrag(){
+    if(!dragging)return;
+    dragging=false;track.style.transition="";
+    if(dx<-48&&tourIndex===0)tourIndex=1;
+    else if(dx>48&&tourIndex===1)tourIndex=0;
+    startX=null;dx=0;renderTour();
+  }
+  vp.addEventListener("pointerup",endDrag);
+  vp.addEventListener("pointercancel",endDrag);
+})();
+
 renderSavedPreview();
+routeFromHash();
+if(!tourSeen())setTimeout(openTour,350);
 </script>
 </body>
 </html>
